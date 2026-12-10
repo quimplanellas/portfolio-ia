@@ -1,0 +1,12 @@
+{
+  "tipo": "duda",
+  "urgencia": "baja",
+  "escalar": false,
+  "idioma": "ca",
+  "datos_que_faltan": [],
+  "resumen": "La cliente pregunta con qué frecuencia debe calibrar el Qubit 4.",
+  "borrador": "Bon dia,\n\nGràcies per la seva consulta. La calibració del Qubit 4 es recomana realitzar‑la abans de cada sessió d’anàlisi o quan es canviï el lot de reagents. També és convenient comprovar la calibració si es detecten variacions en les mesures.\n\nSi necessita més detalls, pot consultar el manual d’usuari del Qubit 4 o sol·licitar una trucada amb un tècnic.\n\nCordialment,\nEquipo de Soporte — LabServ Ibérica",
+  "alertas": [],
+  "aviso": null,
+  "motivo": null
+}

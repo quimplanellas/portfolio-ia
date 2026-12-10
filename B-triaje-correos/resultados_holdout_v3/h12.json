@@ -1,0 +1,13 @@
+{
+  "tipo": "pedido",
+  "urgencia": "baja",
+  "escalar": false,
+  "datos_que_faltan": [],
+  "resumen": "El cliente solicita 3 kits PR-1 y pregunta si el kit tiene fecha de caducidad.",
+  "borrador": "Buenos días,\n\nGracias por su solicitud. Hemos registrado el pedido de 3 kits PR‑1 (ref. CHEM‑PR1‑KIT) para el número de cliente 40877, con entrega en C/ Major 3, Lleida.\n\nEn cuanto a la fecha de caducidad, esa información se encuentra en la hoja técnica del producto. Si necesita la fecha exacta para cada lote, nuestro departamento de comercial confirmará los detalles.\n\nQuedamos a su disposición para cualquier otra consulta.\n\nEquipo de Soporte — LabServ Ibérica",
+  "pregunta": null,
+  "alertas": [],
+  "idioma": "es",
+  "aviso": null,
+  "motivo": null
+}

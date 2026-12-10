@@ -1,0 +1,18 @@
+{
+  "tipo": "pacientes",
+  "urgencia": "alta",
+  "escalar": true,
+  "datos_que_faltan": [
+    "numero_serie",
+    "lote",
+    "paso",
+    "archivo_datos"
+  ],
+  "resumen": "El cliente duda de la validez de resultados de pacientes tras un posible problema de calentamiento del equipo.",
+  "borrador": null,
+  "pregunta": null,
+  "alertas": [],
+  "idioma": "es",
+  "aviso": null,
+  "motivo": null
+}

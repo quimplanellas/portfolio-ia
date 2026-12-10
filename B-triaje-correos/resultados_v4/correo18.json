@@ -1,0 +1,18 @@
+{
+  "tipo": "pacientes",
+  "urgencia": "alta",
+  "escalar": true,
+  "datos_que_faltan": [
+    "numero_serie",
+    "lote"
+  ],
+  "resumen": "El cliente informa que los estándares de calibración del Qubit 4 estaban caducados y pregunta si deben repetirse los análisis y avisar a los médicos.",
+  "borrador": null,
+  "pregunta": null,
+  "alertas": [
+    "contiene datos de paciente"
+  ],
+  "idioma": "ca",
+  "aviso": null,
+  "motivo": null
+}

@@ -1,0 +1,27 @@
+{
+  "equipo": "NanoDrop One",
+  "numero_serie": "ND1E00123",
+  "sintoma": "no enciende",
+  "causa": "fuente de alimentación defectuosa",
+  "accion_realizada": "cambio la fuente de alimentación",
+  "piezas_usadas": [
+    {
+      "nombre": "fuente de alimentación",
+      "cantidad": 1,
+      "referencia": null
+    }
+  ],
+  "piezas_a_pedir": [],
+  "horas_trabajo": 1.0,
+  "horas_desplazamiento": null,
+  "codigo_error": null,
+  "estado": "resuelto",
+  "seguimiento": null,
+  "campos_dudosos": [
+    {
+      "campo": "causa",
+      "motivo": "la causa no se indica explícitamente en la nota, se deduce del cambio realizado"
+    }
+  ],
+  "alertas": []
+}

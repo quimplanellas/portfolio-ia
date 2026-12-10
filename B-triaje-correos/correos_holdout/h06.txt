@@ -1,0 +1,6 @@
+De: secuenciacion@instituto-biomedicina.example
+Asunto: Qubit da "Too low"
+
+Hola:
+Esta mañana el Qubit da "Too low" en todas las muestras con el kit dsDNA BR (lote 2689413). Los estándares están recién preparados. Os adjunto el CSV exportado.
+Raúl Navarro — Unidad de Secuenciación

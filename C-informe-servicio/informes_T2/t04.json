@@ -1,0 +1,21 @@
+{
+  "equipo": "Espectrofotómetro SpecX",
+  "numero_serie": "SX5521009",
+  "sintoma": "Pantalla en blanco al arrancar",
+  "causa": "Cable de la pantalla defectuoso",
+  "accion_realizada": "Comprobó pantalla en blanco al arrancar; Cambió el cable de la pantalla; Verificó arranque normal",
+  "piezas_usadas": [
+    {
+      "nombre": "cable de pantalla",
+      "cantidad": 1,
+      "referencia": null
+    }
+  ],
+  "piezas_a_pedir": [],
+  "horas_trabajo": 2.0,
+  "horas_desplazamiento": null,
+  "codigo_error": null,
+  "estado": "resuelto",
+  "seguimiento": "Se dejó constancia del error Err 42 en otro equipo del laboratorio, sin intervención",
+  "campos_dudosos": []
+}

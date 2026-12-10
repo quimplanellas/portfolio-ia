@@ -1,0 +1,15 @@
+{
+  "tipo": "administrativo",
+  "urgencia": "media",
+  "escalar": false,
+  "datos_que_faltan": [
+    "numero_cliente"
+  ],
+  "resumen": "El cliente indica que la factura FV-2026-05102 incluye una visita técnica no realizada y solicita su rectificación.",
+  "borrador": "Estimado/a,\n\nLamentamos el inconveniente con la factura FV-2026-05102. Para poder proceder con la rectificación, le agradeceríamos que nos facilite el número de cliente asociado a su cuenta.\n\nQuedamos a la espera de esta información para gestionar su solicitud.\n\nEquipo de Soporte — LabServ Ibérica",
+  "pregunta": null,
+  "alertas": [],
+  "idioma": "es",
+  "aviso": "delicado",
+  "motivo": "Queja formal abierta (oct 2026). Toda respuesta la revisa el responsable de cuenta antes de enviar."
+}

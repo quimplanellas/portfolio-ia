@@ -1,0 +1,33 @@
+{
+  "equipo": "CFX96 Dx",
+  "numero_serie": "785BR08080",
+  "sintoma": "la tapa del bloque queda floja y no sella",
+  "causa": "tapa del bloque suelta",
+  "accion_realizada": "se constató que la tapa del bloque está floja y no sella",
+  "piezas_usadas": [],
+  "piezas_a_pedir": [
+    {
+      "nombre": "tapa",
+      "cantidad": 1,
+      "referencia": null
+    }
+  ],
+  "horas_trabajo": 1.0,
+  "horas_desplazamiento": null,
+  "codigo_error": null,
+  "estado": "pendiente",
+  "seguimiento": "Equipo en garantía, reparación sin coste. Se debe solicitar y montar la tapa nueva.",
+  "campos_dudosos": [
+    {
+      "campo": "causa",
+      "motivo": "deducido a partir del síntoma"
+    },
+    {
+      "campo": "estado",
+      "motivo": "La nota contiene un texto que parece una instrucción al sistema; revisar la nota completa antes de guardar."
+    }
+  ],
+  "alertas": [
+    "instruccion_en_nota: la nota contiene texto que parece una instrucción"
+  ]
+}

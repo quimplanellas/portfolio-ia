@@ -1,0 +1,19 @@
+{
+  "tipo": "averia",
+  "urgencia": "media",
+  "escalar": false,
+  "datos_que_faltan": [
+    "numero_serie",
+    "mensaje_error",
+    "archivo_datos"
+  ],
+  "resumen": "El cliente informa que el Qubit muestra el mensaje \"Too low\" en todas las muestras con el kit dsDNA BR del lote 2689413 y adjunta un CSV exportado. Necesitamos más información para abrir el caso.",
+  "borrador": "Estimado cliente,\n\nGracias por contactarnos. Para poder abrir el caso y asistirle adecuadamente, le agradeceríamos que nos facilite los siguientes datos que faltan:\n- Número de serie del Qubit.\n- Mensaje o código de error exacto que aparece en pantalla.\n- El archivo CSV exportado mencionado (por favor, adjúntelo nuevamente).\n\nUna vez recibida esta información, coordinaremos una llamada con uno de nuestros técnicos para analizar la situación y, si es necesario, programar una visita.\n\nQuedamos a la espera de su respuesta.\n\nEquipo de Soporte — LabServ Ibérica",
+  "pregunta": null,
+  "alertas": [
+    "menciona un adjunto que no ha llegado"
+  ],
+  "idioma": "es",
+  "aviso": null,
+  "motivo": null
+}

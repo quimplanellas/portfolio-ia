@@ -1,0 +1,7 @@
+From: procurement@centro-secuenciacion.example
+Subject: Qubit tubes order
+
+Hello,
+We need 5 boxes of Qubit assay tubes (ref. Q32856). Customer number 51200. How much would it be, and can you ship it this week?
+Kind regards,
+Sophie Laurent — Procurement

@@ -1,0 +1,16 @@
+{
+  "tipo": "averia",
+  "urgencia": "alta",
+  "escalar": false,
+  "datos_que_faltan": [
+    "mensaje_error",
+    "paso"
+  ],
+  "resumen": "El brazo de muestreo del NanoDrop One no cierra completamente, impidiendo realizar mediciones.",
+  "borrador": "Dear Tom Becker,\n\nThank you for contacting us regarding the issue with the sampling arm of your NanoDrop One (serial AZY2104419). To proceed with opening a support case, could you please provide the exact error message or code displayed by the instrument, and let us know any troubleshooting steps you have already attempted?\n\nOnce we have this information, we can arrange a call with one of our technicians to resolve the problem as quickly as possible.\n\nBest regards,\nSupport Team — LabServ Ibérica",
+  "pregunta": null,
+  "alertas": [],
+  "idioma": "en",
+  "aviso": null,
+  "motivo": null
+}

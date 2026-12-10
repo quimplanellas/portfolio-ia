@@ -1,0 +1,13 @@
+{
+  "tipo": "duda",
+  "urgencia": "baja",
+  "escalar": false,
+  "datos_que_faltan": [],
+  "resumen": "El cliente pregunta por el volumen de muestra necesario para usar el NanoDrop One.",
+  "borrador": "Hola,\n\nGracias por su mensaje. Entendemos que su consulta es la siguiente: ¿Qué volumen de muestra se debe colocar en el NanoDrop One para medir ADN?\n\nPara una consulta de este tipo le recomendamos consultar el manual del fabricante del equipo. Si lo prefiere, podemos organizar una llamada con un especialista de aplicaciones para resolverla.\n\nSaludos cordiales,\nEquipo de Soporte — LabServ Ibérica",
+  "pregunta": "¿Qué volumen de muestra se debe colocar en el NanoDrop One para medir ADN?",
+  "alertas": [],
+  "idioma": "es",
+  "aviso": null,
+  "motivo": null
+}

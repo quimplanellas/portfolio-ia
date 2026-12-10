@@ -1,0 +1,13 @@
+{
+  "tipo": "duda",
+  "urgencia": "baja",
+  "escalar": false,
+  "datos_que_faltan": [],
+  "resumen": "El cliente pregunta si el Qubit 4 es compatible con el ensayo RNA IQ y dónde se encuentran los umbrales de integridad/calidad.",
+  "borrador": "Hello,\n\nThank you for your message. We understand your question as follows: Does the Qubit 4 support the RNA IQ assay and where are the integrity/quality thresholds defined?\n\nFor this kind of question, please refer to the equipment manufacturer's manual. If you prefer, we can arrange a call with an applications specialist to help you.\n\nKind regards,\nEquipo de Soporte — LabServ Ibérica",
+  "pregunta": "Does the Qubit 4 support the RNA IQ assay and where are the integrity/quality thresholds defined?",
+  "alertas": [],
+  "idioma": "en",
+  "aviso": "experto",
+  "motivo": "Usuarios muy técnicos: respuesta técnica y directa, sin explicaciones básicas."
+}

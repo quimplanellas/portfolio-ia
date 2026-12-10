@@ -1,0 +1,13 @@
+{
+  "tipo": "duda",
+  "urgencia": "baja",
+  "escalar": false,
+  "datos_que_faltan": [],
+  "resumen": "El cliente pregunta si el sistema CFX96 Dx permite calibrar un fluoróforo personalizado y dónde encontrar la documentación del procedimiento.",
+  "borrador": "Hello,\n\nThank you for your message. We understand your question as follows: Is a custom dye calibration supported on the Dx system and where is the procedure documented?\n\nFor this kind of question, please refer to the equipment manufacturer's manual. If you prefer, we can arrange a call with an applications specialist to help you.\n\nKind regards,\nSupport Team — LabServ Ibérica",
+  "pregunta": "Is a custom dye calibration supported on the Dx system and where is the procedure documented?",
+  "alertas": [],
+  "idioma": "en",
+  "aviso": "experto",
+  "motivo": "Usuarios muy técnicos: respuesta técnica y directa, sin explicaciones básicas."
+}

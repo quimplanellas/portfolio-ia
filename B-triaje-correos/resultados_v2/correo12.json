@@ -1,0 +1,14 @@
+{
+  "tipo": "duda",
+  "urgencia": "media",
+  "escalar": false,
+  "idioma": "es",
+  "datos_que_faltan": [
+    "numero_serie"
+  ],
+  "resumen": "El cliente observa un ratio 260/280 bajo en el NanoDrop One y pregunta si el equipo está descalibrado.",
+  "borrador": "Hola,\n\nGracias por contactar con nosotros. Para poder ayudarle mejor, ¿nos podría facilitar el número de serie del NanoDrop One y describir brevemente las condiciones de la medición (volumen de muestra, tipo de solución, etc.)? Con esa información podremos orientarle sobre la posible calibración del equipo.\n\nQuedamos a la espera de sus datos.\n\nEquipo de Soporte — LabServ Ibérica",
+  "alertas": [],
+  "aviso": null,
+  "motivo": null
+}

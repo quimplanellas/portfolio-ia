@@ -1,0 +1,6 @@
+De: suministros@biolab-lleida.example
+Asunto: Pedido PR-1
+
+Buenos días:
+Pedimos 3 kits PR-1 (ref. CHEM-PR1-KIT), número de cliente 40877, entrega en C/ Major 3, Lleida. Y otra cosa: ¿el kit tiene fecha de caducidad?
+Teresa Mir

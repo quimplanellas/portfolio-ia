@@ -1,0 +1,17 @@
+{
+  "tipo": "pacientes",
+  "urgencia": "alta",
+  "escalar": true,
+  "datos_que_faltan": [
+    "numero_serie"
+  ],
+  "resumen": "El cliente sospecha que el bloque del CFX96 Dx no calentó correctamente y pregunta si los resultados emitidos son válidos.",
+  "borrador": null,
+  "pregunta": null,
+  "alertas": [
+    "contiene datos de paciente"
+  ],
+  "idioma": "es",
+  "aviso": null,
+  "motivo": null
+}

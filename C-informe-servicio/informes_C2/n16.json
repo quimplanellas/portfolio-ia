@@ -1,0 +1,15 @@
+{
+  "equipo": "NanoDrop One",
+  "numero_serie": "ND1B00998",
+  "sintoma": null,
+  "causa": null,
+  "accion_realizada": "Se realizó una medición y funcionó correctamente",
+  "piezas_usadas": [],
+  "piezas_a_pedir": [],
+  "horas_trabajo": 0.25,
+  "horas_desplazamiento": null,
+  "codigo_error": null,
+  "estado": "resuelto",
+  "seguimiento": "Se abrió un aviso aparte para el termociclador con error 'Lid Error 4012'",
+  "campos_dudosos": []
+}

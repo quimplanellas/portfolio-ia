@@ -1,0 +1,7 @@
+From: l.weber@genomica-arenal.example
+Subject: Qubit 4 – RNA IQ
+
+Hi,
+Does the Qubit 4 support the RNA IQ assay, and where are the integrity/quality thresholds defined?
+Thanks,
+Lena Weber

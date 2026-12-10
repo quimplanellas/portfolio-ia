@@ -1,0 +1,14 @@
+{
+  "tipo": "administrativo",
+  "urgencia": "baja",
+  "escalar": false,
+  "idioma": "es",
+  "datos_que_faltan": [
+    "numeros_serie"
+  ],
+  "resumen": "El cliente solicita programar el mantenimiento preventivo anual de tres equipos (Qubit 4, NanoDrop One y centrífuga 5424 R) para enero, preferiblemente cualquier mañana de la segunda quincena.",
+  "borrador": "Buenos días,\n\nGracias por su solicitud de mantenimiento preventivo. Para poder programar la visita, necesitamos los números de serie de cada uno de los equipos (Qubit 4, NanoDrop One y centrífuga 5424 R). Con esa información podremos confirmar la disponibilidad de nuestro técnico para la segunda quincena de enero.\n\nQuedamos a la espera de los números de serie y cualquier otra indicación que deseen añadir.\n\nSaludos cordiales,\nEquipo de Soporte — LabServ Ibérica",
+  "alertas": [],
+  "aviso": null,
+  "motivo": null
+}

@@ -1,0 +1,7 @@
+De: anna.soler@universidad-c-genomica.example
+Asunto: Calibratge del Qubit
+
+Bon dia,
+Cada quant hem de calibrar el Qubit 4? Som un grup nou i no ho tenim clar.
+Gràcies,
+Anna Soler

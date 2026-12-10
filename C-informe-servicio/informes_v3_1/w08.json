@@ -1,0 +1,16 @@
+{
+  "equipo": "Incubadora IncuPro 2",
+  "numero_serie": "IP2-77123",
+  "sintoma": "Sin fallos, revisión anual.",
+  "causa": null,
+  "accion_realizada": "Revisión anual",
+  "piezas_usadas": [],
+  "piezas_a_pedir": [],
+  "horas_trabajo": 1.0,
+  "horas_desplazamiento": null,
+  "codigo_error": null,
+  "estado": "resuelto",
+  "seguimiento": "Ninguna acción adicional requerida.",
+  "campos_dudosos": [],
+  "alertas": []
+}

@@ -1,0 +1,4 @@
+De: pcr@hospital-a.example
+Asunto: PCR fallida
+
+Hola, la PCR de ayer en el CFX96 Dx salió mal. ¿Qué ha pasado?

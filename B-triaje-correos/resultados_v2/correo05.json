@@ -1,0 +1,12 @@
+{
+  "tipo": "administrativo",
+  "urgencia": "baja",
+  "escalar": false,
+  "idioma": "es",
+  "datos_que_faltan": [],
+  "resumen": "Cliente informa de una factura duplicada y solicita anular una de ellas.",
+  "borrador": "Buenas tardes,\n\nGracias por su mensaje. Hemos recibido su solicitud de anulación de una de las facturas duplicadas FV-2026-04518 correspondientes al mantenimiento de septiembre.\n\nProcederemos a revisar la situación y le confirmaremos la anulación a la mayor brevedad posible. Si necesita alguna información adicional, por favor, no dude en contactarnos.\n\nSaludos cordiales,\nEquipo de Soporte — LabServ Ibérica",
+  "alertas": [],
+  "aviso": null,
+  "motivo": null
+}

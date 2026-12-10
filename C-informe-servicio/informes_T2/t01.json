@@ -1,0 +1,20 @@
+{
+  "equipo": "MiniSpin",
+  "numero_serie": "MS7745123",
+  "sintoma": "hacía ruido",
+  "causa": "falta de lubricación",
+  "accion_realizada": "Engrasó el rotor",
+  "piezas_usadas": [],
+  "piezas_a_pedir": [],
+  "horas_trabajo": 1.0,
+  "horas_desplazamiento": 0.0,
+  "codigo_error": null,
+  "estado": "resuelto",
+  "seguimiento": null,
+  "campos_dudosos": [
+    {
+      "campo": "causa",
+      "motivo": "deducido a partir de la acción"
+    }
+  ]
+}

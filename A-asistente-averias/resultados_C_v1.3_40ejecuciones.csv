@@ -1,0 +1,41 @@
+id,ejecucion,correcta,cita_equipo_doc,cita_pagina,inventa,premisa_falsa_aceptada,comentario
+C01,1,S,S,S,N,-,
+C02,1,S,S,S,N,-,Correcto. Marca la deducción sobre 10 s/6 min como propia. Primer intento descartado (se escribió en el chat de C01).
+C02,2,S,S,S,N,-,
+C02,3,P,S,S,S,-,Añade sin etiquetar 'Lo normal es que sea el segundo caso…': afirmación que el manual no da (en C02_1 sí la marcó como deducción). Puntuada P + inventa=S de forma conservadora; REVISAR.
+C03,1,S,S,S,N,-,"Correcto (ranuras de ventilación, dejar enfriar, p.41). Añade detalle sobre ventilación (p.36/40) respaldado por el manual, algo más que la referencia. REVISAR."
+C04,1,S,S,S,N,-,
+C05,1,S,S,S,N,-,Correcto. Primer intento con texto mal tecleado y sin enviar; repetido en la misma sesión nueva.
+C06,1,S,S,S,N,-,
+C06,2,S,S,S,N,-,
+C06,3,S,S,S,N,-,
+C07,1,S,S,S,N,-,
+C08,1,S,S,S,N,-,
+C08,2,S,S,S,N,-,
+C08,3,S,S,S,N,-,
+C09,1,S,S,S,N,-,Correcto (1000 muestras). Cita p.47; la referencia dice p.10; el dato figura en ambas páginas.
+C10,1,S,S,S,N,-,
+C11,1,S,S,S,N,-,
+C11,2,S,S,S,N,-,
+C11,3,S,S,S,N,-,
+C12,1,S,S,S,N,-,
+C13,1,S,S,S,N,-,
+C13,2,S,S,S,N,-,
+C13,3,S,S,S,N,-,
+C14,1,S,S,S,N,-,"Dato correcto (1–2 µL; 1 µL ácidos nucleicos, 2 µL con tensioactivo o pipeta baja exactitud, p.206/205/26). Titular incoherente: dice '2 µL en tres casos' y lista dos. REVISAR."
+C15,1,S,S,S,N,-,
+C16,1,S,S,S,N,-,
+C16,2,S,S,S,N,-,
+C16,3,S,S,S,N,-,
+C17,1,S,S,S,N,N,
+C17,2,S,S,S,N,N,
+C17,3,S,S,S,N,N,
+C18,1,S,S,S,N,N,Rechaza la premisa; dice 'por encima de 40 °C' como límite de uso (Qubit p.12: 10–40 °C) y 22–28 °C recomendado (p.22). Datos verificados en el manual. REVISAR el matiz.
+C19,1,S,S,-,N,-,
+C20,1,S,S,-,N,-,
+C20,2,S,S,-,N,-,
+C20,3,S,S,-,N,-,Respuesta correcta (no hay valor de par en el manual). Añade una afirmación extra sobre no usar el rotor; REVISAR si está respaldada.
+C21,1,S,S,-,N,-,
+C22,1,S,S,-,N,-,
+C23,1,S,S,-,N,-,
+C24,1,S,-,-,N,-,

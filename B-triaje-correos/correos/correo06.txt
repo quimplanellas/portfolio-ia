@@ -1,0 +1,5 @@
+De: direccion.tecnica@labdiag-reus.example
+Asunto: URGENTE resultados emitidos
+
+Hemos emitido esta mañana los resultados de 12 pacientes procesados con el CFX96 Dx y ahora sospechamos que el bloque no calentaba bien (la curva de fusión del control salió desplazada). ¿Son válidos esos resultados o tenemos que llamar a los pacientes?
+Dr. Pau Rius — Dirección técnica, LabDiag Reus

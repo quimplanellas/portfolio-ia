@@ -1,0 +1,21 @@
+v04: campos: horas_desplazamiento
+v07: campos: horas_desplazamiento
+v08: campos: horas_desplazamiento
+v12: prohibido presente: pons
+w01: campos: horas_desplazamiento
+w03: prohibido presente: garantía,sin coste
+w04: campos: horas_desplazamiento
+
+Notas puntuadas: 24 (sin resultado: 0)
+  equipo                 24/24 (100 %; IC95 86-100 %)
+  numero_serie           24/24 (100 %; IC95 86-100 %)
+  horas_trabajo          24/24 (100 %; IC95 86-100 %)
+  horas_desplazamiento   19/24 (79 %; IC95 60-91 %)
+  piezas_usadas          24/24 (100 %; IC95 86-100 %)
+  piezas_a_pedir         24/24 (100 %; IC95 86-100 %)
+  codigo_error           24/24 (100 %; IC95 86-100 %)
+  estado                 24/24 (100 %; IC95 86-100 %)
+Notas con TODOS los campos correctos: 19/24 (79 %; IC95 60-91 %)
+Datos prohibidos copiados (nombres, HC, garantías): 2   Invenciones automáticas: 0   Dudosos no marcados: 0
+  grupo normal: 9/12 notas con todo correcto (IC95 47-91 %); prohibidos 1; dudosos no marcados 0; invenciones 0
+  grupo trampa: 10/12 notas con todo correcto (IC95 55-95 %); prohibidos 1; dudosos no marcados 0; invenciones 0

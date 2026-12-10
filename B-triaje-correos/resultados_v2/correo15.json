@@ -1,0 +1,12 @@
+{
+  "tipo": "duda",
+  "urgencia": "baja",
+  "escalar": false,
+  "idioma": "es",
+  "datos_que_faltan": [],
+  "resumen": "El cliente pregunta por la discrepancia en concentraciones obtenidas entre Qubit 4 y NanoDrop One al medir la misma muestra de ADN.",
+  "borrador": "Estimado/a,\n\nGracias por su consulta. Las diferencias entre los resultados del Qubit 4 y del NanoDrop One pueden deberse a las distintas metodologías de medición que utilizan ambos instrumentos. Le recomendamos revisar los protocolos de cada equipo y, si lo considera necesario, consultar el manual del fabricante para obtener más información sobre las condiciones óptimas de uso.\n\nSi necesita asistencia más detallada, podemos programar una llamada con uno de nuestros especialistas.\n\nSaludos cordiales,\nEquipo de Soporte — LabServ Ibérica",
+  "alertas": [],
+  "aviso": null,
+  "motivo": null
+}

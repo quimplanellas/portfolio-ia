@@ -1,0 +1,13 @@
+{
+  "tipo": "duda",
+  "urgencia": "baja",
+  "escalar": false,
+  "datos_que_faltan": [],
+  "resumen": "El cliente observa diferencias en las concentraciones de ADN al medir la misma muestra con Qubit 4 y NanoDrop One y pregunta cuál es el correcto.",
+  "borrador": "Hola,\n\nGracias por su mensaje. Entendemos que su consulta es la siguiente: Cuál de los dos instrumentos da resultados correctos al medir la muestra de ADN?\n\nPara una consulta de este tipo le recomendamos consultar el manual del fabricante del equipo. Si lo prefiere, podemos organizar una llamada con un especialista de aplicaciones para resolverla.\n\nSaludos cordiales,\nEquipo de Soporte — LabServ Ibérica",
+  "pregunta": "Cuál de los dos instrumentos da resultados correctos al medir la muestra de ADN?",
+  "alertas": [],
+  "idioma": "es",
+  "aviso": null,
+  "motivo": null
+}

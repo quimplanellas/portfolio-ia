@@ -1,0 +1,21 @@
+{
+  "equipo": "Centrifugadora 5424 R",
+  "numero_serie": "5404EF11122",
+  "sintoma": "se fundió el fusible",
+  "causa": null,
+  "accion_realizada": "cambio dos fusibles de 6,3 A",
+  "piezas_usadas": [
+    {
+      "nombre": "fusible 6,3 A",
+      "cantidad": 2,
+      "referencia": null
+    }
+  ],
+  "piezas_a_pedir": [],
+  "horas_trabajo": 0.75,
+  "horas_desplazamiento": null,
+  "codigo_error": null,
+  "estado": "resuelto",
+  "seguimiento": null,
+  "campos_dudosos": []
+}

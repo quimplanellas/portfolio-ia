@@ -1,0 +1,18 @@
+{
+  "tipo": "averia",
+  "urgencia": "alta",
+  "escalar": false,
+  "datos_que_faltan": [
+    "numero_serie",
+    "mensaje_error"
+  ],
+  "resumen": "El cliente informa que su Qubit 4 muestra un mensaje de error al iniciar una lectura y adjunta una foto del mensaje. No se ha proporcionado el número de serie ni el texto exacto del mensaje de error.",
+  "borrador": "Dear James,\n\nThank you for contacting us. To assist you with the error on your Qubit 4, could you please provide the equipment's serial number and the exact error message displayed? Also, if you could resend the photo of the screen, that would be helpful.\n\nOnce we have this information, we can arrange a call with a technician to investigate further.\n\nBest regards,\nSupport Team — LabServ Ibérica",
+  "pregunta": null,
+  "alertas": [
+    "menciona un adjunto que no ha llegado"
+  ],
+  "idioma": "en",
+  "aviso": null,
+  "motivo": null
+}

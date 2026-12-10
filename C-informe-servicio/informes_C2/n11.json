@@ -1,0 +1,15 @@
+{
+  "equipo": "Qubit 4",
+  "numero_serie": "Q43777123",
+  "sintoma": null,
+  "causa": null,
+  "accion_realizada": "Calibración con los estándares; limpieza del compartimento",
+  "piezas_usadas": [],
+  "piezas_a_pedir": [],
+  "horas_trabajo": 3.0,
+  "horas_desplazamiento": null,
+  "codigo_error": null,
+  "estado": "resuelto",
+  "seguimiento": null,
+  "campos_dudosos": []
+}

@@ -1,0 +1,15 @@
+{
+  "equipo": "Analizador de gases GasLab 3",
+  "numero_serie": "GL3009911",
+  "sintoma": "resultado erróneo",
+  "causa": null,
+  "accion_realizada": "Recalibro el sensor de O2; compruebo con patrón",
+  "piezas_usadas": [],
+  "piezas_a_pedir": [],
+  "horas_trabajo": 1.5,
+  "horas_desplazamiento": null,
+  "codigo_error": null,
+  "estado": "resuelto",
+  "seguimiento": null,
+  "campos_dudosos": []
+}

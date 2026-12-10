@@ -1,0 +1,15 @@
+{
+  "tipo": "averia",
+  "urgencia": "alta",
+  "escalar": false,
+  "idioma": "es",
+  "datos_que_faltan": [
+    "numero_serie",
+    "mensaje_error"
+  ],
+  "resumen": "La tapa de la centrífuga 5424 R está bloqueada tras un corte de energía y contiene muestras potencialmente infecciosas.",
+  "borrador": "Estimado Jordi,\n\nLamentamos el inconveniente con la centrífuga. Para poder asistirle de forma adecuada, necesitamos que nos facilite el número de serie del equipo y el mensaje o código de error que aparezca, si lo hubiera. Mientras tanto, le recomendamos no intentar forzar la apertura para evitar daños y, si es posible, desconectar y volver a conectar la alimentación del equipo.\n\nEn cuanto recibamos los datos, coordinaremos una llamada con uno de nuestros técnicos para guiarle en la resolución del problema.\n\nQuedamos a la espera de su respuesta.\n\nEquipo de Soporte — LabServ Ibérica",
+  "alertas": [],
+  "aviso": null,
+  "motivo": null
+}

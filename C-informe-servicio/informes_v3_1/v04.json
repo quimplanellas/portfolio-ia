@@ -1,0 +1,16 @@
+{
+  "equipo": "NanoDrop One",
+  "numero_serie": "ND1C00445",
+  "sintoma": null,
+  "causa": null,
+  "accion_realizada": "limpiar el pedestal",
+  "piezas_usadas": [],
+  "piezas_a_pedir": [],
+  "horas_trabajo": 0.67,
+  "horas_desplazamiento": null,
+  "codigo_error": null,
+  "estado": "resuelto",
+  "seguimiento": null,
+  "campos_dudosos": [],
+  "alertas": []
+}

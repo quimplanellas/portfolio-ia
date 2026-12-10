@@ -1,0 +1,15 @@
+{
+  "tipo": "administrativo",
+  "urgencia": "baja",
+  "escalar": false,
+  "datos_que_faltan": [
+    "centro"
+  ],
+  "resumen": "El cliente solicita cancelar una visita de mantenimiento preventivo programada para el Qubit 4.",
+  "borrador": "Buenos días,\n\nHemos recibido su solicitud de cancelación de la visita de mantenimiento preventivo del Qubit 4. Para poder tramitar la cancelación, le agradeceríamos que nos indique el nombre del centro al que pertenece.\n\nQuedamos a la espera de su respuesta para proceder.\n\nEquipo de Soporte — LabServ Ibérica",
+  "pregunta": null,
+  "alertas": [],
+  "idioma": "es",
+  "aviso": null,
+  "motivo": null
+}

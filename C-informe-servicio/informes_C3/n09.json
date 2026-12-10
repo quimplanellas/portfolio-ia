@@ -1,0 +1,21 @@
+{
+  "equipo": "NanoDrop One",
+  "numero_serie": "ND1A00112",
+  "sintoma": "Pedestal rayado, medidas con mucha variación",
+  "causa": "Pedestal rayado",
+  "accion_realizada": "Se midió el equipo observando gran variación; se constató pedestal rayado",
+  "piezas_usadas": [],
+  "piezas_a_pedir": [
+    {
+      "nombre": "Pedestal",
+      "cantidad": 1,
+      "referencia": null
+    }
+  ],
+  "horas_trabajo": 0.5,
+  "horas_desplazamiento": 1.0,
+  "codigo_error": null,
+  "estado": "pendiente",
+  "seguimiento": "Pendiente de recibir el pedestal y su sustitución",
+  "campos_dudosos": []
+}

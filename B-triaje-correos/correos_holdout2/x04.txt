@@ -1,0 +1,5 @@
+De: virologia@hospital-e.example
+Asunto: Validez cargas virales
+
+Ayer una placa del CFX96 Dx estuvo dos horas en la bandeja antes de cargarla. Los resultados de carga viral de esos pacientes ya están en el sistema. ¿Podemos darlos por buenos?
+Dra. Núria Sala

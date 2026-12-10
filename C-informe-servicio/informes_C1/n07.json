@@ -1,0 +1,15 @@
+{
+  "equipo": "CFX96 Dx",
+  "numero_serie": "785BR01234",
+  "sintoma": "alarma E3 en la nevera de la sala",
+  "causa": null,
+  "accion_realizada": "calibración anual hecha",
+  "piezas_usadas": [],
+  "piezas_a_pedir": [],
+  "horas_trabajo": 2.0,
+  "horas_desplazamiento": null,
+  "codigo_error": "E3",
+  "estado": "resuelto",
+  "seguimiento": "Avisar al mantenimiento de la nevera sobre la alarma E3",
+  "campos_dudosos": []
+}

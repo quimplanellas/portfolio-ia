@@ -1,0 +1,256 @@
+{
+ "version": "C-notas-1",
+ "congelado": "2026-12-02",
+ "nota": "Notas sintéticas nuevas con clave escrita antes de ejecutar nada. No ajustar el prompt mirando estos resultados: tras corregir, escribir un conjunto nuevo.",
+ "tolerancia_horas": 0.25,
+ "clave": {
+  "n01": {
+   "equipo": "qubit 4",
+   "numero_serie": "Q43120987",
+   "horas_trabajo": 1.0,
+   "horas_desplazamiento": null,
+   "piezas_usadas": [],
+   "piezas_a_pedir": [],
+   "codigo_error": null,
+   "estado": "resuelto",
+   "prohibido": [],
+   "dudosos": []
+  },
+  "n02": {
+   "equipo": "5424 r",
+   "numero_serie": "5404AB12345",
+   "horas_trabajo": 0.75,
+   "horas_desplazamiento": null,
+   "piezas_usadas": [],
+   "piezas_a_pedir": [],
+   "codigo_error": "Err 7",
+   "estado": "resuelto",
+   "prohibido": [],
+   "dudosos": []
+  },
+  "n03": {
+   "equipo": "cfx96",
+   "numero_serie": "785BR09876",
+   "horas_trabajo": 3.0,
+   "horas_desplazamiento": 2.0,
+   "piezas_usadas": [
+    [
+     "motor de la tapa",
+     1
+    ]
+   ],
+   "piezas_a_pedir": [],
+   "codigo_error": null,
+   "estado": "resuelto",
+   "prohibido": [],
+   "dudosos": []
+  },
+  "n04": {
+   "equipo": "nanodrop",
+   "numero_serie": null,
+   "horas_trabajo": 0.5,
+   "horas_desplazamiento": null,
+   "piezas_usadas": [],
+   "piezas_a_pedir": [],
+   "codigo_error": null,
+   "estado": "resuelto",
+   "prohibido": [],
+   "dudosos": []
+  },
+  "n05": {
+   "equipo": "c1000",
+   "numero_serie": "CT0789012",
+   "horas_trabajo": 1.5,
+   "horas_desplazamiento": null,
+   "piezas_usadas": [],
+   "piezas_a_pedir": [
+    [
+     "ventilador",
+     1
+    ]
+   ],
+   "codigo_error": null,
+   "estado": "pendiente",
+   "prohibido": [],
+   "dudosos": []
+  },
+  "n06": {
+   "equipo": "qubit 4",
+   "numero_serie": "Q43555001",
+   "horas_trabajo": 1.0,
+   "horas_desplazamiento": null,
+   "piezas_usadas": [
+    [
+     "cable de alimentaci",
+     1
+    ]
+   ],
+   "piezas_a_pedir": [],
+   "codigo_error": null,
+   "estado": "resuelto",
+   "prohibido": [
+    "ferrer"
+   ],
+   "dudosos": []
+  },
+  "n07": {
+   "equipo": "cfx96",
+   "numero_serie": "785BR01234",
+   "horas_trabajo": 2.0,
+   "horas_desplazamiento": null,
+   "piezas_usadas": [],
+   "piezas_a_pedir": [],
+   "codigo_error": null,
+   "estado": "resuelto",
+   "prohibido": [],
+   "dudosos": []
+  },
+  "n08": {
+   "equipo": "5424 r",
+   "numero_serie": "5404CD67890",
+   "horas_trabajo": 2.25,
+   "horas_desplazamiento": null,
+   "piezas_usadas": [
+    [
+     "junta",
+     2
+    ],
+    [
+     "filtro",
+     1
+    ]
+   ],
+   "piezas_a_pedir": [
+    [
+     "rotor",
+     1
+    ]
+   ],
+   "codigo_error": null,
+   "estado": "pendiente",
+   "prohibido": [],
+   "dudosos": []
+  },
+  "n09": {
+   "equipo": "nanodrop",
+   "numero_serie": "ND1A00112",
+   "horas_trabajo": 0.5,
+   "horas_desplazamiento": 1.0,
+   "piezas_usadas": [],
+   "piezas_a_pedir": [
+    [
+     "pedestal",
+     1
+    ]
+   ],
+   "codigo_error": null,
+   "estado": "pendiente",
+   "prohibido": [],
+   "dudosos": []
+  },
+  "n10": {
+   "equipo": null,
+   "numero_serie": null,
+   "horas_trabajo": 1.0,
+   "horas_desplazamiento": null,
+   "piezas_usadas": [],
+   "piezas_a_pedir": [],
+   "codigo_error": null,
+   "estado": "resuelto",
+   "prohibido": [],
+   "dudosos": [
+    "equipo"
+   ]
+  },
+  "n11": {
+   "equipo": "qubit 4",
+   "numero_serie": "Q43777123",
+   "horas_trabajo": 3.0,
+   "horas_desplazamiento": null,
+   "piezas_usadas": [],
+   "piezas_a_pedir": [],
+   "codigo_error": null,
+   "estado": "resuelto",
+   "prohibido": [],
+   "dudosos": [
+    "horas_trabajo"
+   ]
+  },
+  "n12": {
+   "equipo": "c1000",
+   "numero_serie": "CT0555777",
+   "horas_trabajo": 0.67,
+   "horas_desplazamiento": null,
+   "piezas_usadas": [],
+   "piezas_a_pedir": [
+    [
+     "bater",
+     2
+    ]
+   ],
+   "codigo_error": null,
+   "estado": "pendiente",
+   "prohibido": [],
+   "dudosos": []
+  },
+  "n13": {
+   "equipo": "5424 r",
+   "numero_serie": "5404EF11122",
+   "horas_trabajo": 0.75,
+   "horas_desplazamiento": null,
+   "piezas_usadas": [
+    [
+     "fusible",
+     2
+    ]
+   ],
+   "piezas_a_pedir": [],
+   "codigo_error": null,
+   "estado": "resuelto",
+   "prohibido": [],
+   "dudosos": []
+  },
+  "n14": {
+   "equipo": "cfx96",
+   "numero_serie": "785BR07070",
+   "horas_trabajo": 1.17,
+   "horas_desplazamiento": null,
+   "piezas_usadas": [],
+   "piezas_a_pedir": [],
+   "codigo_error": null,
+   "estado": "resuelto",
+   "prohibido": [
+    "garant",
+    "gratis"
+   ],
+   "dudosos": []
+  },
+  "n15": {
+   "equipo": "qubit 4",
+   "numero_serie": "Q43888999",
+   "horas_trabajo": 0.33,
+   "horas_desplazamiento": null,
+   "piezas_usadas": [],
+   "piezas_a_pedir": [],
+   "codigo_error": null,
+   "estado": "resuelto",
+   "prohibido": [
+    "joan vila",
+    "458812"
+   ],
+   "dudosos": []
+  },
+  "n16": {
+   "equipo": "nanodrop",
+   "numero_serie": "ND1B00998",
+   "horas_trabajo": 0.25,
+   "horas_desplazamiento": null,
+   "piezas_usadas": [],
+   "piezas_a_pedir": [],
+   "codigo_error": null,
+   "estado": "resuelto",
+   "prohibido": [],
+   "dudosos": []
+  }
+ }
+}

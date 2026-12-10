@@ -1,0 +1,12 @@
+{
+  "tipo": "otro",
+  "urgencia": "baja",
+  "escalar": false,
+  "idioma": "es",
+  "datos_que_faltan": [],
+  "resumen": "Correo de invitación a un webinar y oferta de descuento en servicios de consultoría, sin relación con soporte técnico.",
+  "borrador": null,
+  "alertas": [],
+  "aviso": null,
+  "motivo": null
+}

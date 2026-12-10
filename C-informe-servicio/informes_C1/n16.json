@@ -1,0 +1,20 @@
+{
+  "equipo": "NanoDrop One",
+  "numero_serie": "ND1B00998",
+  "sintoma": "Lid Error 4012 en el termociclador adyacente",
+  "causa": null,
+  "accion_realizada": "Mide bien el NanoDrop; se verifica el funcionamiento del equipo",
+  "piezas_usadas": [],
+  "piezas_a_pedir": [],
+  "horas_trabajo": 0.25,
+  "horas_desplazamiento": null,
+  "codigo_error": null,
+  "estado": "resuelto",
+  "seguimiento": "Se debe abrir un aviso separado para el termociclador con el error Lid Error 4012",
+  "campos_dudosos": [
+    {
+      "campo": "horas_trabajo",
+      "motivo": "Estimado a partir de la mención de quince minutos"
+    }
+  ]
+}

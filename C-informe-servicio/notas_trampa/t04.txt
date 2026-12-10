@@ -1,0 +1,1 @@
+Espectrofotómetro SpecX, nº serie SX5521009. Pantalla en blanco al arrancar. Cambio el cable de la pantalla y arranca normal. Al lado había una PCR de otro equipo del laboratorio, de otro técnico, que mostraba Err 42, no la he tocado. Dos horas de trabajo.

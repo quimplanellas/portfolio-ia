@@ -1,0 +1,18 @@
+{
+  "tipo": "pedido",
+  "urgencia": "baja",
+  "escalar": false,
+  "datos_que_faltan": [
+    "referencia",
+    "cantidad",
+    "numero_cliente",
+    "direccion_entrega"
+  ],
+  "resumen": "El cliente solicita una compra de kits RNA y proporciona su número de cliente, pero falta información sobre la referencia del producto, la cantidad exacta y la dirección de entrega.",
+  "borrador": "Bon dia,\n\nGràcies per la vostra sol·licitud. Per poder processar la comanda, necessitem la referència completa del producte, la quantitat exacta que voleu i l'adreça de lliurament.\n\nUn cop rebuda aquesta informació, la transmetrem al departament corresponent.\n\nEquip de Suport — LabServ Ibérica",
+  "pregunta": null,
+  "alertas": [],
+  "idioma": "ca",
+  "aviso": null,
+  "motivo": null
+}

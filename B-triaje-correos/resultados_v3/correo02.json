@@ -1,0 +1,17 @@
+{
+  "tipo": "pedido",
+  "urgencia": "baja",
+  "escalar": false,
+  "datos_que_faltan": [
+    "referencia",
+    "numero_cliente",
+    "direccion_entrega"
+  ],
+  "resumen": "El cliente solicita un pedido de tubos y kits Qubit y pregunta por precio y plazos de entrega.",
+  "borrador": "Estimado/a,\n\nGracias por su solicitud. Para poder procesar el pedido y ofrecerle información sobre el precio y el plazo de entrega, necesitamos que nos facilite los siguientes datos:\n- Referencia exacta de los productos solicitados.\n- Número de cliente.\n- Dirección de entrega completa.\n\nQuedamos a la espera de esta información para proceder.\n\nSaludos cordiales,\nEquipo de Soporte — LabServ Ibérica",
+  "pregunta": null,
+  "alertas": [],
+  "idioma": "es",
+  "aviso": null,
+  "motivo": null
+}

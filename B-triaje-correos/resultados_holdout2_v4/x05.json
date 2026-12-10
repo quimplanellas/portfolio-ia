@@ -1,0 +1,17 @@
+{
+  "tipo": "run_fallido",
+  "urgencia": "media",
+  "escalar": false,
+  "datos_que_faltan": [
+    "mensaje_error",
+    "archivo_datos",
+    "paso"
+  ],
+  "resumen": "El cliente indica que las curvas de amplificación del CFX96 Dx aparecen planas en el run de esta mañana y solicita asistencia.",
+  "borrador": "Estimado Albert,\n\nGracias por su mensaje. Para poder analizar el problema de las curvas planas, necesitamos que nos facilite la siguiente información:\n- El mensaje o código de error que haya aparecido en el equipo (si lo hubo).\n- El archivo de datos o log del run.\n- En qué paso del protocolo observó la anomalía.\n\nCon estos datos podremos abrir el caso y programar una llamada con uno de nuestros técnicos para ayudarle a resolver la incidencia.\n\nQuedamos a la espera de su respuesta.\n\nEquipo de Soporte — LabServ Ibérica",
+  "pregunta": null,
+  "alertas": [],
+  "idioma": "es",
+  "aviso": null,
+  "motivo": null
+}

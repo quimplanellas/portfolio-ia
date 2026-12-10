@@ -1,0 +1,14 @@
+{
+  "tipo": "pacientes",
+  "urgencia": "media",
+  "escalar": true,
+  "idioma": "es",
+  "datos_que_faltan": [],
+  "resumen": "El cliente pregunta cuál de los dos equipos está proporcionando la medida correcta de ADN.",
+  "borrador": null,
+  "alertas": [
+    "contiene datos de paciente"
+  ],
+  "aviso": null,
+  "motivo": null
+}

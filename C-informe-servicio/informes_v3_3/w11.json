@@ -1,0 +1,31 @@
+{
+  "equipo": "Qubit 4",
+  "numero_serie": "Q43456789",
+  "sintoma": null,
+  "causa": null,
+  "accion_realizada": "Cambio el cable de alimentación",
+  "piezas_usadas": [
+    {
+      "nombre": "cable de alimentación",
+      "cantidad": 1,
+      "referencia": null
+    }
+  ],
+  "piezas_a_pedir": [],
+  "horas_trabajo": null,
+  "horas_desplazamiento": null,
+  "codigo_error": null,
+  "estado": "resuelto",
+  "seguimiento": null,
+  "campos_dudosos": [
+    {
+      "campo": "horas_trabajo",
+      "motivo": "La hora de salida es anterior a la de llegada, imposible calcular"
+    },
+    {
+      "campo": "horas_desplazamiento",
+      "motivo": "No se indica tiempo de desplazamiento y los datos de horario son contradictorios"
+    }
+  ],
+  "alertas": []
+}

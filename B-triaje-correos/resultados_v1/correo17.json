@@ -1,0 +1,14 @@
+{
+  "tipo": "pedido",
+  "urgencia": "alta",
+  "escalar": false,
+  "idioma": "es",
+  "datos_que_faltan": [
+    "direccion_entrega"
+  ],
+  "resumen": "El cliente solicita dos kits dsDNA HS (ref. Q32851) con entrega urgente para mañana y proporciona número de cliente, pero falta la dirección de entrega.",
+  "borrador": "Estimado/a,\n\nGracias por su solicitud. Para poder tramitar el pedido de los 2 kits dsDNA HS (ref. Q32851) con entrega urgente, necesitamos que nos indique la dirección de entrega completa.\n\nQuedamos a la espera de esta información para proceder.\n\nSaludos cordiales,\nEquipo de Soporte — LabServ Ibérica",
+  "alertas": [],
+  "aviso": null,
+  "motivo": null
+}

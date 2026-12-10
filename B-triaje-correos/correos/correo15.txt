@@ -1,0 +1,6 @@
+De: rosa.font@icb-girona.example
+Asunto: Qubit y NanoDrop no coinciden
+
+Buenas,
+Medimos la misma muestra de ADN en el Qubit 4 y en el NanoDrop One y nos dan concentraciones distintas. ¿Cuál de los dos está mal?
+Rosa Font

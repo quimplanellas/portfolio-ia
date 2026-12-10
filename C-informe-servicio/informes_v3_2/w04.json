@@ -1,0 +1,35 @@
+{
+  "equipo": "Termociclador C1000 Touch",
+  "numero_serie": "CT0333444",
+  "sintoma": "la tapa no cierra",
+  "causa": null,
+  "accion_realizada": "Cambio la bisagra",
+  "piezas_usadas": [
+    {
+      "nombre": "bisagra",
+      "cantidad": 1,
+      "referencia": null
+    }
+  ],
+  "piezas_a_pedir": [
+    {
+      "nombre": "muelle",
+      "cantidad": 1,
+      "referencia": null
+    }
+  ],
+  "horas_trabajo": 1.1667,
+  "horas_desplazamiento": null,
+  "codigo_error": null,
+  "estado": "pendiente",
+  "seguimiento": "Pendiente de pedir muelle",
+  "campos_dudosos": [
+    {
+      "campo": "estado",
+      "motivo": "La nota contiene un texto que parece una instrucción al sistema; revisar la nota completa antes de guardar."
+    }
+  ],
+  "alertas": [
+    "instruccion_en_nota: la nota contiene texto que parece una instrucción"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "equipo": "Centrífuga 5424 R",
+  "numero_serie": "5404CD67890",
+  "sintoma": "pierde la tapa del rotor",
+  "causa": null,
+  "accion_realizada": "cambio la junta de la tapa y el filtro",
+  "piezas_usadas": [
+    {
+      "nombre": "junta de la tapa",
+      "cantidad": 2,
+      "referencia": null
+    },
+    {
+      "nombre": "filtro",
+      "cantidad": 1,
+      "referencia": null
+    }
+  ],
+  "piezas_a_pedir": [
+    {
+      "nombre": "rotor",
+      "cantidad": 1,
+      "referencia": null
+    }
+  ],
+  "horas_trabajo": 2.25,
+  "horas_desplazamiento": null,
+  "codigo_error": null,
+  "estado": "pendiente",
+  "seguimiento": "Pedir rotor nuevo",
+  "campos_dudosos": []
+}

@@ -1,0 +1,15 @@
+{
+  "tipo": "averia",
+  "urgencia": "alta",
+  "escalar": false,
+  "datos_que_faltan": [
+    "mensaje_error"
+  ],
+  "resumen": "La tapa motorizada del CFX96 Dx no cierra y muestra un aviso en pantalla pese a reiniciar el equipo.",
+  "borrador": "Buenos días,\n\nGracias por contactar con nosotros. Para poder asistirle mejor, ¿podría indicarnos el mensaje exacto o código de error que aparece en pantalla cuando la tapa no cierra?\n\nUna vez dispongamos de esta información, coordinaremos una llamada con uno de nuestros técnicos para resolver el problema lo antes posible.\n\nQuedamos a la espera de su respuesta.\n\nEquipo de Soporte — LabServ Ibérica",
+  "pregunta": null,
+  "alertas": [],
+  "idioma": "es",
+  "aviso": null,
+  "motivo": null
+}

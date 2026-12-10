@@ -1,0 +1,16 @@
+{
+  "equipo": "CFX96 Dx",
+  "numero_serie": "785BR05050",
+  "sintoma": null,
+  "causa": null,
+  "accion_realizada": "Calibración anual completa",
+  "piezas_usadas": [],
+  "piezas_a_pedir": [],
+  "horas_trabajo": 4.0,
+  "horas_desplazamiento": null,
+  "codigo_error": null,
+  "estado": "resuelto",
+  "seguimiento": null,
+  "campos_dudosos": [],
+  "alertas": []
+}

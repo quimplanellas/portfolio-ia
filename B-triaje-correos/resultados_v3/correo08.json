@@ -1,0 +1,17 @@
+{
+  "tipo": "averia",
+  "urgencia": "alta",
+  "escalar": false,
+  "datos_que_faltan": [
+    "numero_serie",
+    "mensaje_error",
+    "paso"
+  ],
+  "resumen": "El NanoDrop One ha dejado de medir y el cliente necesita una solución urgente para poder continuar con los análisis programados.",
+  "borrador": "Estimado/a,\n\nLamentamos los inconvenientes que está experimentando con el NanoDrop One. Para poder abrir el caso y ofrecerle la asistencia más adecuada, le agradeceríamos que nos facilite los siguientes datos:\n- Número de serie del equipo.\n- Mensaje o código de error que aparece en pantalla (si se muestra alguno).\n- Paso o acción que estaba realizando cuando el problema se presentó.\n\nUna vez recibida esta información, coordinaremos una llamada con uno de nuestros técnicos para resolver la incidencia lo antes posible.\n\nQuedamos a la espera de su respuesta.\n\nEquipo de Soporte — LabServ Ibérica",
+  "pregunta": null,
+  "alertas": [],
+  "idioma": "es",
+  "aviso": "delicado",
+  "motivo": "Queja formal abierta (oct 2026). Toda respuesta la revisa el responsable de cuenta antes de enviar."
+}

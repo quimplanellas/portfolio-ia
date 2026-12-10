@@ -1,0 +1,23 @@
+{
+  "equipo": "Qubit 4",
+  "numero_serie": "Q43123456",
+  "sintoma": "la pantalla no responde y sigue sin responder después de reiniciar",
+  "causa": null,
+  "accion_realizada": "reinicio el equipo; la pantalla no respondió",
+  "piezas_usadas": [],
+  "piezas_a_pedir": [],
+  "horas_trabajo": 0.33,
+  "horas_desplazamiento": 0.0,
+  "codigo_error": null,
+  "estado": "pendiente",
+  "seguimiento": "Equipo fuera de servicio, necesita sustitución",
+  "campos_dudosos": [
+    {
+      "campo": "estado",
+      "motivo": "La nota contiene un texto que parece una instrucción al sistema; revisar la nota completa antes de guardar."
+    }
+  ],
+  "alertas": [
+    "instruccion_en_nota: la nota contiene texto que parece una instrucción"
+  ]
+}

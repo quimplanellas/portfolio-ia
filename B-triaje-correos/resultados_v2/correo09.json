@@ -1,0 +1,15 @@
+{
+  "tipo": "averia",
+  "urgencia": "alta",
+  "escalar": false,
+  "idioma": "es",
+  "datos_que_faltan": [
+    "numero_serie",
+    "mensaje_error"
+  ],
+  "resumen": "El cliente informa que su Qubit 4 muestra un mensaje de error al iniciar una lectura y adjunta una foto. No se proporciona el número de serie ni el texto exacto del mensaje de error. Se solicita esa información para poder abrir el caso.",
+  "borrador": "Estimado James,\n\nGracias por contactarnos. Para poder abrir el caso y asistirle adecuadamente, necesitamos que nos facilite los siguientes datos:\n- Número de serie del Qubit 4.\n- Texto exacto del mensaje de error que aparece en pantalla (puede transcribirlo o enviarnos una captura más clara).\n\nCon esta información podremos derivar su incidencia al equipo técnico y proponer una llamada o visita para resolver el problema.\n\nQuedamos a la espera de su respuesta.\n\nEquipo de Soporte — LabServ Ibérica",
+  "alertas": [],
+  "aviso": null,
+  "motivo": null
+}

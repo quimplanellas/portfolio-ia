@@ -1,0 +1,21 @@
+{
+  "tipo": "run_fallido",
+  "urgencia": "alta",
+  "escalar": false,
+  "idioma": "es",
+  "datos_que_faltan": [
+    "numero_serie",
+    "mensaje_error",
+    "archivo_datos",
+    "lote",
+    "paso",
+    "centro",
+    "contacto",
+    "telefono"
+  ],
+  "resumen": "El cliente informa de una PCR fallida en el equipo CFX96 Dx y solicita información sobre la causa.",
+  "borrador": "Estimado/a,\n\nLamentamos el inconveniente con la PCR realizada ayer. Para poder analizar el caso y ofrecerle la mejor asistencia, necesitamos que nos facilite la siguiente información:\n- Número de serie del equipo CFX96 Dx.\n- Mensaje o código de error que haya aparecido.\n- Archivo de datos o log del run.\n- Lote del reactivo o kit utilizado.\n- Paso del protocolo en el que se produjo la falla.\n- Centro donde se realizó la prueba.\n- Nombre y teléfono de la persona de contacto.\n\nCon estos datos podremos abrir el caso y programar una llamada con uno de nuestros técnicos para revisarlo en detalle.\n\nQuedamos a la espera de su respuesta.\n\nEquipo de Soporte — LabServ Ibérica",
+  "alertas": [],
+  "aviso": null,
+  "motivo": null
+}

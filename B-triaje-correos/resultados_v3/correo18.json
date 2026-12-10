@@ -1,0 +1,13 @@
+{
+  "tipo": "pacientes",
+  "urgencia": "alta",
+  "escalar": true,
+  "datos_que_faltan": [],
+  "resumen": "El cliente informa que los estándares de calibración estaban caducados y pregunta si los resultados de pacientes deben repetirse y avisar a los médicos.",
+  "borrador": null,
+  "pregunta": null,
+  "alertas": [],
+  "idioma": "ca",
+  "aviso": null,
+  "motivo": null
+}

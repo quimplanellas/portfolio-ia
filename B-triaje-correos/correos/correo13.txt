@@ -1,0 +1,7 @@
+From: d.ortega@genomica-arenal.example
+Subject: CFX96 Dx – custom dye calibration
+
+Hi,
+We plan to run a new multiplex panel with a custom fluorophore on our CFX96 Dx. Is a custom dye calibration supported on the Dx system, and where is the procedure documented?
+Best,
+David Ortega

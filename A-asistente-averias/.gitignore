@@ -1,0 +1,4 @@
+# Manuales con copyright: solo se enlazan, no se suben
+*.pdf
+# Respuestas completas del asistente (citan los manuales)
+*.odt

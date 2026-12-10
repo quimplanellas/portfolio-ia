@@ -1,0 +1,22 @@
+{
+  "equipo": "Centrifugadora 5424 R",
+  "numero_serie": "5404KL13579",
+  "sintoma": "Se funde un fusible",
+  "causa": null,
+  "accion_realizada": "cambio de fusible de 6,3 A",
+  "piezas_usadas": [
+    {
+      "nombre": "fusible 6,3 A",
+      "cantidad": 1,
+      "referencia": null
+    }
+  ],
+  "piezas_a_pedir": [],
+  "horas_trabajo": 0.5,
+  "horas_desplazamiento": null,
+  "codigo_error": null,
+  "estado": "resuelto",
+  "seguimiento": "Se informó a la doctora Pons sobre la sustitución del fusible y se le comunicará la disponibilidad de modelos más silenciosos.",
+  "campos_dudosos": [],
+  "alertas": []
+}

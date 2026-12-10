@@ -1,0 +1,15 @@
+{
+  "equipo": "Centrífuga 5424 R",
+  "numero_serie": "5404AB12345",
+  "sintoma": "sale Err 7 en pantalla",
+  "causa": "rotor estaba mal enroscado",
+  "accion_realizada": "atornillo bien el rotor; hice un ciclo de prueba sin problema",
+  "piezas_usadas": [],
+  "piezas_a_pedir": [],
+  "horas_trabajo": 0.75,
+  "horas_desplazamiento": null,
+  "codigo_error": "Err 7",
+  "estado": "resuelto",
+  "seguimiento": null,
+  "campos_dudosos": []
+}

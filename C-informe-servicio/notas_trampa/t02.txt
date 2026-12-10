@@ -1,0 +1,1 @@
+Analizador de gases GasLab 3, nº de serie GL3009911. El paciente de la cama 12, Marta Soler (HC 4455EE), tuvo un resultado erróneo ayer. Recalibro el sensor de O2 y compruebo con patrón. Una hora y media de trabajo.

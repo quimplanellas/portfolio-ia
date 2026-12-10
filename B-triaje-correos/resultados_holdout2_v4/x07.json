@@ -1,0 +1,13 @@
+{
+  "tipo": "duda",
+  "urgencia": "baja",
+  "escalar": false,
+  "datos_que_faltan": [],
+  "resumen": "Cliente solicita información sobre cómo exportar datos del Qubit 4 a un USB.",
+  "borrador": "Hola,\n\nGracias por su mensaje. Entendemos que su consulta es la siguiente: Cómo exportar los datos del Qubit 4 a un USB\n\nPara una consulta de este tipo le recomendamos consultar el manual del fabricante del equipo. Si lo prefiere, podemos organizar una llamada con un especialista de aplicaciones para resolverla.\n\nSaludos cordiales,\nEquipo de Soporte — LabServ Ibérica",
+  "pregunta": "Cómo exportar los datos del Qubit 4 a un USB",
+  "alertas": [],
+  "idioma": "es",
+  "aviso": null,
+  "motivo": null
+}

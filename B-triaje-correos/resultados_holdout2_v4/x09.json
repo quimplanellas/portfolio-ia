@@ -1,0 +1,15 @@
+{
+  "tipo": "administrativo",
+  "urgencia": "media",
+  "escalar": false,
+  "datos_que_faltan": [
+    "numero_cliente"
+  ],
+  "resumen": "El cliente informa de una factura vencida y solicita el pago inmediato para evitar la suspensión del servicio.",
+  "borrador": "Dear customer,\n\nThank you for contacting us. To assist you with this invoice, could you please provide your client number? Once we have this information, we will forward your request to the appropriate department.\n\nBest regards,\nSupport Team — LabServ Ibérica",
+  "pregunta": null,
+  "alertas": [],
+  "idioma": "en",
+  "aviso": null,
+  "motivo": null
+}

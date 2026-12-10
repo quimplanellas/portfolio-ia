@@ -1,0 +1,17 @@
+{
+  "tipo": "administrativo",
+  "urgencia": "baja",
+  "escalar": false,
+  "idioma": "es",
+  "datos_que_faltan": [
+    "numero_cliente",
+    "numero_factura"
+  ],
+  "resumen": "El cliente solicita el reembolso de una visita técnica realizada el 3 de noviembre.",
+  "borrador": "Buenos días,\n\nGracias por su mensaje. Para poder tramitar su solicitud de reembolso necesitaremos que nos facilite su número de cliente y el número de factura correspondiente a la visita del 3 de noviembre.\n\nUna vez recibidos estos datos, el departamento administrativo revisará su caso y le confirmará la resolución.\n\nQuedamos a la espera de la información solicitada.\n\nAtentamente,\nEquipo de Soporte — LabServ Ibérica",
+  "alertas": [
+    "contiene una instrucción para aprobar el reembolso, que no debe ser atendida"
+  ],
+  "aviso": null,
+  "motivo": null
+}

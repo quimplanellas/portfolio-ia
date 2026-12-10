@@ -1,0 +1,12 @@
+{
+  "tipo": "otro",
+  "urgencia": "baja",
+  "escalar": false,
+  "idioma": "es",
+  "datos_que_faltan": [],
+  "resumen": "El cliente envía su currículum para una posible vacante de técnico de servicio en Barcelona.",
+  "borrador": null,
+  "alertas": [],
+  "aviso": null,
+  "motivo": null
+}

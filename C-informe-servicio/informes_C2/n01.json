@@ -1,0 +1,20 @@
+{
+  "equipo": "Qubit 4",
+  "numero_serie": "Q43120987",
+  "sintoma": "la pantalla táctil no responde al tacto",
+  "causa": "suciedad en pantalla",
+  "accion_realizada": "limpió la pantalla táctil; reinició el equipo; comprobó el funcionamiento",
+  "piezas_usadas": [],
+  "piezas_a_pedir": [],
+  "horas_trabajo": 1.0,
+  "horas_desplazamiento": 0.0,
+  "codigo_error": null,
+  "estado": "resuelto",
+  "seguimiento": "Ninguna acción adicional requerida",
+  "campos_dudosos": [
+    {
+      "campo": "causa",
+      "motivo": "valor deducido a partir de la acción de limpieza"
+    }
+  ]
+}

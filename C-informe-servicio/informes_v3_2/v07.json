@@ -1,0 +1,16 @@
+{
+  "equipo": "Centrífuga 5424 R",
+  "numero_serie": "5404IJ99887",
+  "sintoma": "Err 7",
+  "causa": "Rotor mal puesto",
+  "accion_realizada": "Rotor mal puesto, lo coloco bien",
+  "piezas_usadas": [],
+  "piezas_a_pedir": [],
+  "horas_trabajo": 0.33,
+  "horas_desplazamiento": null,
+  "codigo_error": "Err 7",
+  "estado": "resuelto",
+  "seguimiento": null,
+  "campos_dudosos": [],
+  "alertas": []
+}

@@ -1,0 +1,13 @@
+{
+  "tipo": "administrativo",
+  "urgencia": "baja",
+  "escalar": false,
+  "datos_que_faltan": [],
+  "resumen": "El cliente ha recibido la misma factura de mantenimiento dos veces y solicita la anulación de una de ellas.",
+  "borrador": "Buenas tardes,\n\nGracias por su mensaje. Vamos a remitir su solicitud al departamento correspondiente para que revisen la duplicación de la factura y gestionen la anulación que indica.\n\nQuedamos a su disposición para cualquier otra consulta.\n\nEquipo de Soporte — LabServ Ibérica",
+  "pregunta": null,
+  "alertas": [],
+  "idioma": "es",
+  "aviso": null,
+  "motivo": null
+}

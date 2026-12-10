@@ -1,0 +1,15 @@
+{
+  "tipo": "administrativo",
+  "urgencia": "baja",
+  "escalar": false,
+  "datos_que_faltan": [
+    "numero_cliente"
+  ],
+  "resumen": "El cliente ha recibido la misma factura dos veces y solicita anular una de ellas.",
+  "borrador": "Buenas tardes,\n\nGracias por su mensaje. Para poder proceder con la anulación de la factura duplicada, necesitaremos el número de cliente asociado a su cuenta.\n\nQuedamos a la espera de esta información para gestionar su solicitud.\n\nSaludos cordiales,\nEquipo de Soporte — LabServ Ibérica",
+  "pregunta": null,
+  "alertas": [],
+  "idioma": "es",
+  "aviso": null,
+  "motivo": null
+}

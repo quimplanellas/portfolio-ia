@@ -1,0 +1,16 @@
+{
+  "tipo": "pacientes",
+  "urgencia": "alta",
+  "escalar": true,
+  "idioma": "ca",
+  "datos_que_faltan": [
+    "numero_serie"
+  ],
+  "resumen": "Los estándares de calibración del Qubit 4 estaban caducados y los resultados de pacientes pueden estar afectados, por lo que es necesario repetir los análisis.",
+  "borrador": null,
+  "alertas": [
+    "contiene datos de paciente"
+  ],
+  "aviso": null,
+  "motivo": null
+}

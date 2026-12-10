@@ -1,0 +1,21 @@
+{
+  "equipo": "CFX96 Dx",
+  "numero_serie": "785BR09876",
+  "sintoma": "La tapa motorizada se queda atascada",
+  "causa": null,
+  "accion_realizada": "Cambio el motor de la tapa; lo pruebo con tres carreras vacías y ok",
+  "piezas_usadas": [
+    {
+      "nombre": "motor de la tapa",
+      "cantidad": 1,
+      "referencia": null
+    }
+  ],
+  "piezas_a_pedir": [],
+  "horas_trabajo": 3.0,
+  "horas_desplazamiento": 2.0,
+  "codigo_error": null,
+  "estado": "resuelto",
+  "seguimiento": null,
+  "campos_dudosos": []
+}

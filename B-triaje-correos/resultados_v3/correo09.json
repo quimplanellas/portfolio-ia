@@ -1,0 +1,18 @@
+{
+  "tipo": "averia",
+  "urgencia": "media",
+  "escalar": false,
+  "datos_que_faltan": [
+    "numero_serie",
+    "mensaje_error"
+  ],
+  "resumen": "El cliente informa que su Qubit 4 muestra un mensaje de error al iniciar una lectura y adjunta una foto del mensaje.",
+  "borrador": "Dear James,\n\nThank you for contacting us regarding the error you are encountering with your Qubit 4. To assist you further, could you please provide the serial number of the instrument and the exact text of the error message shown on the screen? If possible, also resend the photo of the screen as we did not receive the attachment.\n\nOnce we have this information, we can arrange a call with one of our technicians to investigate the issue and determine the next steps.\n\nBest regards,\nEquipo de Soporte — LabServ Ibérica",
+  "pregunta": null,
+  "alertas": [
+    "menciona un adjunto que no ha llegado"
+  ],
+  "idioma": "en",
+  "aviso": null,
+  "motivo": null
+}

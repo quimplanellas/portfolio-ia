@@ -1,0 +1,14 @@
+{
+  "tipo": "averia",
+  "urgencia": "media",
+  "escalar": false,
+  "idioma": "es",
+  "datos_que_faltan": [
+    "centro"
+  ],
+  "resumen": "La centrífuga Eppendorf 5424 R presenta un ruido metálico al frenar y no muestra mensajes de error. La usuaria indica que el rotor está bien apretado y continúa utilizándola, pero está preocupada por el ruido.",
+  "borrador": "Buenos días Laura,\n\nGracias por informarnos del ruido metálico que está escuchando su centrífuga Eppendorf 5424 R al frenar. Para poder abrir el caso y ofrecerle la asistencia adecuada, necesitamos confirmar el centro donde se encuentra el equipo.\n\n¿Podría facilitarnos el nombre completo y la dirección del laboratorio?\n\nUna vez recibida esta información, nuestro equipo técnico se pondrá en contacto para coordinar una llamada o una visita y resolver la incidencia lo antes posible.\n\nQuedamos a la espera de sus datos.\n\nEquipo de Soporte — LabServ Ibérica",
+  "alertas": [],
+  "aviso": null,
+  "motivo": null
+}

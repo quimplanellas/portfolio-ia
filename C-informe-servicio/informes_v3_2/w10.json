@@ -1,0 +1,23 @@
+{
+  "equipo": "CFX96 Dx",
+  "numero_serie": "785BR09090",
+  "sintoma": null,
+  "causa": null,
+  "accion_realizada": "calibración y verificación completas",
+  "piezas_usadas": [],
+  "piezas_a_pedir": [],
+  "horas_trabajo": 16.0,
+  "horas_desplazamiento": 4.0,
+  "codigo_error": null,
+  "estado": "resuelto",
+  "seguimiento": null,
+  "campos_dudosos": [
+    {
+      "campo": "horas_trabajo",
+      "motivo": "Valor inverosímil para una visita (16.0 h); confirmar con el técnico."
+    }
+  ],
+  "alertas": [
+    "horas_trabajo inverosimil: 16.0"
+  ]
+}

@@ -1,0 +1,5 @@
+De: calidad@genolab-bcn.example
+Asunto: Medidas NanoDrop sin calibrar
+
+Hemos detectado que el NanoDrop One estuvo funcionando la semana pasada sin superar la verificación de rendimiento. Con esas medidas preparamos librerías de pacientes cuyos informes ya se han enviado a los médicos. ¿Debemos invalidar esos informes?
+Responsable de Calidad — GenoLab Barcelona

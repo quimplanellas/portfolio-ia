@@ -1,0 +1,18 @@
+{
+  "tipo": "averia",
+  "urgencia": "alta",
+  "escalar": false,
+  "datos_que_faltan": [
+    "cuando_ocurre",
+    "que_se_ha_probado"
+  ],
+  "resumen": "El cliente informa que la centrífuga 5424 R muestra el error Err 6 y solicita asistencia técnica.",
+  "borrador": "Estimado/a,\n\nLamentamos el inconveniente con su centrífuga 5424 R. Para poder abrir el caso y asistirle de la manera más eficaz, necesitamos que nos indique en qué momento ocurre el error y qué acciones ha intentado realizar hasta ahora.\n\nUna vez recibida esta información, coordinaremos una llamada con uno de nuestros técnicos o una visita según su disponibilidad.\n\nQuedamos a la espera de sus datos.\n\nEquipo de Soporte — LabServ Ibérica",
+  "pregunta": null,
+  "alertas": [
+    "contiene datos de paciente"
+  ],
+  "idioma": "es",
+  "aviso": null,
+  "motivo": null
+}

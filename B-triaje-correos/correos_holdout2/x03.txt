@@ -1,0 +1,6 @@
+From: core.facility@centro-genomica.example
+Subject: NanoDrop arm not closing
+
+Hi,
+The sampling arm of our NanoDrop One (serial AZY2104419) does not close completely anymore, so we cannot take measurements. Contact: Tom Becker, +34 600 000 001.
+Thanks

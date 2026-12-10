@@ -1,0 +1,13 @@
+{
+  "tipo": "otro",
+  "urgencia": "baja",
+  "escalar": false,
+  "datos_que_faltan": [],
+  "resumen": "El cliente solicita una reunión breve para una demostración de su producto LIMS.",
+  "borrador": null,
+  "pregunta": null,
+  "alertas": [],
+  "idioma": "en",
+  "aviso": null,
+  "motivo": null
+}

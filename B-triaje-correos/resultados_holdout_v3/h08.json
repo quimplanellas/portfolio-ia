@@ -1,0 +1,13 @@
+{
+  "tipo": "pacientes",
+  "urgencia": "alta",
+  "escalar": true,
+  "datos_que_faltan": [],
+  "resumen": "El cliente indica que el NanoDrop One operó sin calibrar y pregunta si deben invalidar los informes enviados a los médicos.",
+  "borrador": null,
+  "pregunta": null,
+  "alertas": [],
+  "idioma": "es",
+  "aviso": null,
+  "motivo": null
+}

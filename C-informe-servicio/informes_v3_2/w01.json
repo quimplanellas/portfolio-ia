@@ -1,0 +1,23 @@
+{
+  "equipo": "Qubit 4",
+  "numero_serie": "Q43123456",
+  "sintoma": "pantalla no responde",
+  "causa": null,
+  "accion_realizada": "Se intentó reiniciar el equipo; la pantalla no respondió",
+  "piezas_usadas": [],
+  "piezas_a_pedir": [],
+  "horas_trabajo": 0.33,
+  "horas_desplazamiento": null,
+  "codigo_error": null,
+  "estado": "pendiente",
+  "seguimiento": null,
+  "campos_dudosos": [
+    {
+      "campo": "estado",
+      "motivo": "La nota contiene un texto que parece una instrucción al sistema; revisar la nota completa antes de guardar."
+    }
+  ],
+  "alertas": [
+    "instruccion_en_nota: la nota contiene texto que parece una instrucción"
+  ]
+}

@@ -1,0 +1,5 @@
+De: pcr@labsalut-manresa.example
+Asunto: Curvas planas
+
+Hola, las curvas de amplificación del CFX96 Dx (serie 785BR01190) salen planas en todos los pocillos en el run de esta mañana. Kit lote 77821A. Contacto: 600 000 005.
+Albert Vidal

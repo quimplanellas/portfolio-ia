@@ -1,0 +1,15 @@
+{
+  "tipo": "otro",
+  "urgencia": "baja",
+  "escalar": false,
+  "datos_que_faltan": [],
+  "resumen": "El correo es una invitación a un webinar y una oferta comercial, no está relacionado con soporte técnico.",
+  "borrador": null,
+  "pregunta": null,
+  "alertas": [
+    "publicidad"
+  ],
+  "idioma": "en",
+  "aviso": null,
+  "motivo": null
+}

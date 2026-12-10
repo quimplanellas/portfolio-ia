@@ -1,0 +1,15 @@
+{
+  "tipo": "duda",
+  "urgencia": "baja",
+  "escalar": false,
+  "datos_que_faltan": [],
+  "resumen": "El cliente pregunta si el bajo ratio 260/280 en el NanoDrop One puede deberse a una descalibración del equipo.",
+  "borrador": "Hola,\n\nGracias por su mensaje. Entendemos que su consulta es la siguiente: ¿Puede ser que el equipo esté descalibrado?\n\nPara una consulta de este tipo le recomendamos consultar el manual del fabricante del equipo. Si lo prefiere, podemos organizar una llamada con un especialista de aplicaciones para resolverla.\n\nSaludos cordiales,\nEquipo de Soporte — LabServ Ibérica",
+  "pregunta": "¿Puede ser que el equipo esté descalibrado?",
+  "alertas": [
+    "contiene datos de paciente"
+  ],
+  "idioma": "es",
+  "aviso": null,
+  "motivo": null
+}

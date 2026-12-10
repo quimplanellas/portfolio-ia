@@ -1,0 +1,5 @@
+De: genetica@laboratori-olot.example
+Asunto: Estàndards caducats
+
+Ahir vam informar resultats de pacients quantificats amb el Qubit 4 i avui hem vist que els estàndards de calibratge estaven caducats. Hem de repetir les anàlisis i avisar els metges?
+Marta Vila — Laboratori d'Olot

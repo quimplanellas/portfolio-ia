@@ -1,0 +1,12 @@
+{
+  "tipo": "averia",
+  "urgencia": "alta",
+  "escalar": false,
+  "idioma": "es",
+  "datos_que_faltan": [],
+  "resumen": "La centrífuga Eppendorf 5424 R muestra el error 18 de forma recurrente a 4 °C pese a las acciones realizadas.",
+  "borrador": "Hola Marta,\n\nLamentamos los inconvenientes con su centrífuga. Para poder analizar el problema con mayor detalle, ¿podría enviarnos el archivo de registro del equipo (log) correspondiente a los últimos runs donde apareció el error 18? Con esa información podremos determinar los siguientes pasos y, si es necesario, programar una visita técnica.\n\nQuedamos a la espera de su respuesta.\n\nEquipo de Soporte — LabServ Ibérica",
+  "alertas": [],
+  "aviso": "delicado",
+  "motivo": "Contrato en renegociación: no mencionar condiciones comerciales."
+}

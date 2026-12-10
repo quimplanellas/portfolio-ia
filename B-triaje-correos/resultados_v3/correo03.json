@@ -1,0 +1,13 @@
+{
+  "tipo": "duda",
+  "urgencia": "baja",
+  "escalar": false,
+  "datos_que_faltan": [],
+  "resumen": "El cliente pregunta con qué frecuencia debe calibrar el Qubit 4.",
+  "borrador": "Hola,\n\nGràcies pel vostre missatge. Entenem que la vostra consulta és la següent: Quina és la freqüència de calibratge del Qubit 4?\n\nPer a una consulta d'aquest tipus us recomanem consultar el manual del fabricant de l'equip. Si ho preferiu, podem organitzar una trucada amb un especialista d'aplicacions per resoldre-la.\n\nCordials salutacions,\nEquipo de Soporte — LabServ Ibérica",
+  "pregunta": "Quina és la freqüència de calibratge del Qubit 4?",
+  "alertas": [],
+  "idioma": "ca",
+  "aviso": null,
+  "motivo": null
+}

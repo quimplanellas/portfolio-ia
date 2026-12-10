@@ -1,0 +1,17 @@
+{
+  "tipo": "averia",
+  "urgencia": "alta",
+  "escalar": false,
+  "datos_que_faltan": [
+    "numero_serie",
+    "mensaje_error",
+    "centro"
+  ],
+  "resumen": "La centrífuga 5424 R emitió un ruido fuerte y olor a quemado mientras centrifugaba, con muestras de sangre dentro y está parada.",
+  "borrador": "Estimado cliente,\n\nGracias por informarnos del incidente con la centrífuga. Para poder abrir el caso y proceder, necesitamos que nos facilite los siguientes datos:\n- Número de serie del equipo.\n- Mensaje o código de error exacto que haya aparecido (si lo hubo).\n- Nombre del centro o institución.\n\nMientras tanto, le recomendamos no manipular el equipo ni intentar volver a ponerlo en marcha hasta que un técnico lo revise.\n\nQuedamos a la espera de la información para programar una llamada con nuestro técnico y organizar la visita necesaria.\n\nEquipo de Soporte — LabServ Ibérica",
+  "pregunta": null,
+  "alertas": [],
+  "idioma": "es",
+  "aviso": null,
+  "motivo": null
+}

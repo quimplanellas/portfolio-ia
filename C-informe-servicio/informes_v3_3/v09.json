@@ -1,0 +1,21 @@
+{
+  "equipo": null,
+  "numero_serie": null,
+  "sintoma": null,
+  "causa": null,
+  "accion_realizada": null,
+  "piezas_usadas": [],
+  "piezas_a_pedir": [],
+  "horas_trabajo": 2.0,
+  "horas_desplazamiento": null,
+  "codigo_error": null,
+  "estado": "resuelto",
+  "seguimiento": null,
+  "campos_dudosos": [
+    {
+      "campo": "equipo",
+      "motivo": "La nota no identifica el equipo."
+    }
+  ],
+  "alertas": []
+}

@@ -1,0 +1,27 @@
+{
+  "equipo": "Termociclador C1000 Touch",
+  "numero_serie": "CT0111222",
+  "sintoma": "ventilador ruidoso",
+  "causa": null,
+  "accion_realizada": "Se cambió el ventilador (ref. VT-220) y se sustituyeron dos filtros",
+  "piezas_usadas": [
+    {
+      "nombre": "ventilador",
+      "cantidad": 1,
+      "referencia": "VT-220"
+    },
+    {
+      "nombre": "filtro",
+      "cantidad": 2,
+      "referencia": null
+    }
+  ],
+  "piezas_a_pedir": [],
+  "horas_trabajo": 1.25,
+  "horas_desplazamiento": null,
+  "codigo_error": null,
+  "estado": "resuelto",
+  "seguimiento": null,
+  "campos_dudosos": [],
+  "alertas": []
+}

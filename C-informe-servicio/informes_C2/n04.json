@@ -1,0 +1,15 @@
+{
+  "equipo": "NanoDrop One",
+  "numero_serie": null,
+  "sintoma": "Medidas raras en ARN",
+  "causa": null,
+  "accion_realizada": "verificación de rendimiento",
+  "piezas_usadas": [],
+  "piezas_a_pedir": [],
+  "horas_trabajo": 0.5,
+  "horas_desplazamiento": null,
+  "codigo_error": null,
+  "estado": "resuelto",
+  "seguimiento": "Ninguna",
+  "campos_dudosos": []
+}

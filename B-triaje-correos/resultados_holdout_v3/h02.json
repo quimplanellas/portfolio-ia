@@ -1,0 +1,16 @@
+{
+  "tipo": "pedido",
+  "urgencia": "media",
+  "escalar": false,
+  "datos_que_faltan": [
+    "referencia",
+    "direccion_entrega"
+  ],
+  "resumen": "El cliente solicita un pedido de 5 cajas de tubos Qubit y pregunta por el precio y la posibilidad de envío esta semana.",
+  "borrador": "Dear Sophie,\n\nThank you for your request for 5 boxes of Qubit assay tubes (ref. Q32856). To provide you with a quotation and confirm the shipping schedule, could you please provide the delivery address?\n\nWe will forward the pricing and delivery details as soon as we have this information.\n\nBest regards,\nEquipo de Soporte — LabServ Ibérica",
+  "pregunta": null,
+  "alertas": [],
+  "idioma": "en",
+  "aviso": null,
+  "motivo": null
+}

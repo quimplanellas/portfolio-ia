@@ -1,0 +1,21 @@
+{
+  "equipo": "Incubadora IncuPro 2",
+  "numero_serie": "IP2-88231",
+  "sintoma": "Puerta que no cierra bien; el equipo sigue sin mantener 37 grados",
+  "causa": null,
+  "accion_realizada": "Cambio la junta de la puerta",
+  "piezas_usadas": [
+    {
+      "nombre": "junta de la puerta",
+      "cantidad": 1,
+      "referencia": "JNT-220"
+    }
+  ],
+  "piezas_a_pedir": [],
+  "horas_trabajo": 1.0,
+  "horas_desplazamiento": null,
+  "codigo_error": null,
+  "estado": "resuelto",
+  "seguimiento": "El cliente debe volver a llamar si la puerta vuelve a fallar",
+  "campos_dudosos": []
+}

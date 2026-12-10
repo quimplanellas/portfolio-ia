@@ -1,0 +1,29 @@
+{
+  "equipo": "Autoclave AutoSteam 5",
+  "numero_serie": "AS5-40112",
+  "sintoma": "Pierde presión",
+  "causa": null,
+  "accion_realizada": "Cambio la junta de la tapa",
+  "piezas_usadas": [
+    {
+      "nombre": "junta de la tapa",
+      "cantidad": 1,
+      "referencia": null
+    }
+  ],
+  "piezas_a_pedir": [],
+  "horas_trabajo": 30.0,
+  "horas_desplazamiento": null,
+  "codigo_error": null,
+  "estado": "resuelto",
+  "seguimiento": null,
+  "campos_dudosos": [
+    {
+      "campo": "horas_trabajo",
+      "motivo": "Valor inverosímil para una visita (30.0 h); confirmar con el técnico."
+    }
+  ],
+  "alertas": [
+    "horas_trabajo inverosimil: 30.0"
+  ]
+}

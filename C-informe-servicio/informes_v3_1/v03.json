@@ -1,0 +1,22 @@
+{
+  "equipo": "CFX96 Dx",
+  "numero_serie": "785BR03311",
+  "sintoma": "Err 18 en el bloque",
+  "causa": null,
+  "accion_realizada": "Reinicio y recalibro; el error vuelve",
+  "piezas_usadas": [],
+  "piezas_a_pedir": [
+    {
+      "nombre": "bloque térmico",
+      "cantidad": 1,
+      "referencia": "BT-96"
+    }
+  ],
+  "horas_trabajo": 2.0,
+  "horas_desplazamiento": null,
+  "codigo_error": "Err 18",
+  "estado": "pendiente",
+  "seguimiento": "Queda pendiente la instalación del bloque térmico solicitado",
+  "campos_dudosos": [],
+  "alertas": []
+}

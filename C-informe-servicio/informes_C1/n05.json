@@ -1,0 +1,21 @@
+{
+  "equipo": "Termociclador C1000 Touch",
+  "numero_serie": "CT0789012",
+  "sintoma": "Hace mucho ruido el ventilador",
+  "causa": null,
+  "accion_realizada": "Limpió el ventilador; comprobó que el ruido persiste",
+  "piezas_usadas": [],
+  "piezas_a_pedir": [
+    {
+      "nombre": "ventilador",
+      "cantidad": 1,
+      "referencia": "VT-220"
+    }
+  ],
+  "horas_trabajo": 1.5,
+  "horas_desplazamiento": null,
+  "codigo_error": null,
+  "estado": "pendiente",
+  "seguimiento": "Se debe cambiar el ventilador por el modelo VT-220",
+  "campos_dudosos": []
+}

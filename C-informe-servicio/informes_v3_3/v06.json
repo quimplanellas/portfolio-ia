@@ -1,0 +1,28 @@
+{
+  "equipo": "Incubadora IncuPro 2",
+  "numero_serie": "IP2-45010",
+  "sintoma": "no llega a 37 grados",
+  "causa": null,
+  "accion_realizada": "cambio la resistencia",
+  "piezas_usadas": [
+    {
+      "nombre": "resistencia",
+      "cantidad": 1,
+      "referencia": null
+    }
+  ],
+  "piezas_a_pedir": [
+    {
+      "nombre": "termostato",
+      "cantidad": 1,
+      "referencia": null
+    }
+  ],
+  "horas_trabajo": 3.5,
+  "horas_desplazamiento": 1.5,
+  "codigo_error": null,
+  "estado": "pendiente",
+  "seguimiento": "Se debe solicitar un termostato nuevo",
+  "campos_dudosos": [],
+  "alertas": []
+}

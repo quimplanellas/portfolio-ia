@@ -1,0 +1,22 @@
+{
+  "equipo": "Centrífuga 5424 R",
+  "numero_serie": "5404OP11223",
+  "sintoma": "Sale Err 12",
+  "causa": "sensor de tapa defectuoso",
+  "accion_realizada": "cambio el sensor de tapa",
+  "piezas_usadas": [
+    {
+      "nombre": "sensor de tapa",
+      "cantidad": 1,
+      "referencia": null
+    }
+  ],
+  "piezas_a_pedir": [],
+  "horas_trabajo": 1.0,
+  "horas_desplazamiento": null,
+  "codigo_error": "Err 12",
+  "estado": "pendiente",
+  "seguimiento": "Falta calibrar con un técnico de fábrica",
+  "campos_dudosos": [],
+  "alertas": []
+}

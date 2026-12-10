@@ -1,0 +1,27 @@
+{
+  "equipo": "Qubit 4",
+  "numero_serie": "Q43456789",
+  "sintoma": null,
+  "causa": null,
+  "accion_realizada": "Cambio el cable de alimentación",
+  "piezas_usadas": [
+    {
+      "nombre": "cable de alimentación",
+      "cantidad": 1,
+      "referencia": null
+    }
+  ],
+  "piezas_a_pedir": [],
+  "horas_trabajo": null,
+  "horas_desplazamiento": null,
+  "codigo_error": null,
+  "estado": "resuelto",
+  "seguimiento": null,
+  "campos_dudosos": [
+    {
+      "campo": "horas_trabajo",
+      "motivo": "La nota indica hora de inicio 15:00 y hora de fin 13:00, lo que es inconsistente"
+    }
+  ],
+  "alertas": []
+}

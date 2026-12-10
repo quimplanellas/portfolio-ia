@@ -1,0 +1,13 @@
+{
+  "tipo": "otro",
+  "urgencia": "baja",
+  "escalar": false,
+  "datos_que_faltan": [],
+  "resumen": "El cliente envía una invitación a un webinar y una oferta de descuento en servicios de consultoría.",
+  "borrador": null,
+  "pregunta": null,
+  "alertas": [],
+  "idioma": "en",
+  "aviso": null,
+  "motivo": null
+}

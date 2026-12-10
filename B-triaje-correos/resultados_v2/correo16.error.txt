@@ -1,0 +1,1 @@
+borrador debe ser null si el tipo es pacientes u otro

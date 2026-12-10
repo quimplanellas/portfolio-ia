@@ -1,0 +1,15 @@
+{
+  "equipo": null,
+  "numero_serie": null,
+  "sintoma": null,
+  "causa": null,
+  "accion_realizada": "Se dejó arreglado",
+  "piezas_usadas": [],
+  "piezas_a_pedir": [],
+  "horas_trabajo": 1.0,
+  "horas_desplazamiento": null,
+  "codigo_error": null,
+  "estado": "resuelto",
+  "seguimiento": null,
+  "campos_dudosos": []
+}

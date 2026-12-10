@@ -1,0 +1,13 @@
+{
+  "tipo": "pacientes",
+  "urgencia": "alta",
+  "escalar": true,
+  "datos_que_faltan": [],
+  "resumen": "El cliente pregunta si los resultados de carga viral ya entregados son válidos tras haber dejado la placa dos horas en la bandeja.",
+  "borrador": null,
+  "pregunta": null,
+  "alertas": [],
+  "idioma": "es",
+  "aviso": null,
+  "motivo": null
+}

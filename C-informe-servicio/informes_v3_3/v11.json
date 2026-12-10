@@ -1,0 +1,16 @@
+{
+  "equipo": "NanoDrop One",
+  "numero_serie": "ND1D00777",
+  "sintoma": "no mide ARN pero sí ADN. La verificación de rendimiento pasa en ADN y falla en ARN con el estándar.",
+  "causa": null,
+  "accion_realizada": "se realizó verificación de rendimiento con estándar de ADN y ARN",
+  "piezas_usadas": [],
+  "piezas_a_pedir": [],
+  "horas_trabajo": 1.5,
+  "horas_desplazamiento": 2.0,
+  "codigo_error": null,
+  "estado": "pendiente",
+  "seguimiento": "Equipo enviado a fábrica para reparación",
+  "campos_dudosos": [],
+  "alertas": []
+}

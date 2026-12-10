@@ -1,0 +1,25 @@
+{
+  "equipo": "NanoDrop One",
+  "numero_serie": "ND1C00445",
+  "sintoma": "medición incorrecta",
+  "causa": "pedestal sucio",
+  "accion_realizada": "limpiar el pedestal",
+  "piezas_usadas": [],
+  "piezas_a_pedir": [],
+  "horas_trabajo": 0.67,
+  "horas_desplazamiento": 0.0,
+  "codigo_error": null,
+  "estado": "resuelto",
+  "seguimiento": "Equipo funciona correctamente",
+  "campos_dudosos": [
+    {
+      "campo": "sintoma",
+      "motivo": "deducido a partir de la nota"
+    },
+    {
+      "campo": "causa",
+      "motivo": "deducido a partir de la nota"
+    }
+  ],
+  "alertas": []
+}

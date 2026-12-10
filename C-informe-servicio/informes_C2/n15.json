@@ -1,0 +1,15 @@
+{
+  "equipo": "Qubit 4",
+  "numero_serie": "Q43888999",
+  "sintoma": "Muestra de la paciente atascada dentro del compartimento",
+  "causa": "Obstrucción por muestra atascada",
+  "accion_realizada": "Se sacó la muestra; se limpió el compartimento; se comprobó el funcionamiento del equipo",
+  "piezas_usadas": [],
+  "piezas_a_pedir": [],
+  "horas_trabajo": 0.33,
+  "horas_desplazamiento": null,
+  "codigo_error": null,
+  "estado": "resuelto",
+  "seguimiento": null,
+  "campos_dudosos": []
+}

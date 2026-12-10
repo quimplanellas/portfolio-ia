@@ -1,0 +1,13 @@
+{
+  "tipo": "averia",
+  "urgencia": "media",
+  "escalar": false,
+  "datos_que_faltan": [],
+  "resumen": "El equipo Eppendorf 5424 R muestra el error 18 de forma recurrente a 4 °C pese a haber revisado la configuración y limpiado la ventilación.",
+  "borrador": "Dear Marta,\n\nThank you for contacting us regarding the recurring Err 18 on your Eppendorf 5424 R. To better assist you, we would like to arrange a call with one of our technicians to discuss the issue in detail and determine the next steps.\n\nPlease let us know a convenient time for you, and we will schedule the call accordingly.\n\nBest regards,\nEquipo de Soporte — LabServ Ibérica",
+  "pregunta": null,
+  "alertas": [],
+  "idioma": "en",
+  "aviso": "delicado",
+  "motivo": "Contrato en renegociación: no mencionar condiciones comerciales."
+}

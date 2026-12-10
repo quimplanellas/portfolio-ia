@@ -1,0 +1,6 @@
+De: mantenimiento@hospital-d.example
+Asunto: Cambio de fecha calibración
+
+Hola:
+Teníamos la calibración anual del NanoDrop One (n.º de serie AZY1901288) prevista para el día 24, pero ese día tenemos auditoría. ¿Se puede pasar a otro día de esa misma semana?
+Gemma Puig — Servicio de Mantenimiento, Hospital de Granollers

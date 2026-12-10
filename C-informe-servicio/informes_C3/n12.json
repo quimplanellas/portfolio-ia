@@ -1,0 +1,21 @@
+{
+  "equipo": "Termociclador C1000 Touch",
+  "numero_serie": "CT0555777",
+  "sintoma": "la pantalla se apaga sola",
+  "causa": "batería de la placa defectuosa",
+  "accion_realizada": "se constató que la pantalla se apaga; se determinó que la batería de la placa está fallando",
+  "piezas_usadas": [],
+  "piezas_a_pedir": [
+    {
+      "nombre": "batería de placa",
+      "cantidad": 2,
+      "referencia": null
+    }
+  ],
+  "horas_trabajo": 0.67,
+  "horas_desplazamiento": null,
+  "codigo_error": null,
+  "estado": "pendiente",
+  "seguimiento": "pendiente de cambio de batería",
+  "campos_dudosos": []
+}

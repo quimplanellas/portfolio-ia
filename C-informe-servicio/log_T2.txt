@@ -1,0 +1,16 @@
+Modelo: openai/gpt-oss-120b
+Procesando t01.txt...
+Procesando t02.txt...
+Procesando t03.txt...
+Procesando t04.txt...
+Procesando t05.txt...
+
+================================================================================================================
+NOTA              EQUIPO                  COD_ERROR   USADAS  A PEDIR  HORAS   ESTADO     DUDOSOS
+----------------------------------------------------------------------------------------------------------------
+t01               MiniSpin                None        0       0        1.0     resuelto   1
+t02               Analizador de gases Gas None        0       0        1.5     resuelto   0
+t03               Incubadora IncuPro 2    None        1       0        1.0     resuelto   0
+t04               Espectrofotómetro SpecX None        1       0        2.0     resuelto   0
+t05               AutoSteam 5             None        1       0        26.0    resuelto   0
+================================================================================================================

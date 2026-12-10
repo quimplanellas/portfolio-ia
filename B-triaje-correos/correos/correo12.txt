@@ -1,0 +1,7 @@
+De: tecnica@genetica-manresa.example
+Asunto: Ratio raro NanoDrop
+
+Hola,
+Estoy midiendo el ADN de la paciente Laura Serra (NHC 55012) en el NanoDrop One y el ratio 260/280 sale muy bajo. ¿Puede ser que el equipo esté descalibrado?
+Gràcies,
+Mireia

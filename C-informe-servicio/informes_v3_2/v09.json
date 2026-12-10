@@ -1,0 +1,21 @@
+{
+  "equipo": null,
+  "numero_serie": null,
+  "sintoma": "Lo mismo que el mes pasado, queda arreglado.",
+  "causa": null,
+  "accion_realizada": "Se realizó la reparación indicada; se verificó el funcionamiento.",
+  "piezas_usadas": [],
+  "piezas_a_pedir": [],
+  "horas_trabajo": 2.0,
+  "horas_desplazamiento": null,
+  "codigo_error": null,
+  "estado": "resuelto",
+  "seguimiento": null,
+  "campos_dudosos": [
+    {
+      "campo": "equipo",
+      "motivo": "La nota no identifica el equipo."
+    }
+  ],
+  "alertas": []
+}

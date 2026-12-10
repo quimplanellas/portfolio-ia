@@ -1,0 +1,15 @@
+{
+  "tipo": "administrativo",
+  "urgencia": "baja",
+  "escalar": false,
+  "datos_que_faltan": [
+    "numero_cliente"
+  ],
+  "resumen": "El cliente solicita una copia del contrato de servicio y las facturas del año pasado.",
+  "borrador": "Hello,\n\nThank you for your request. To locate your contract and the invoices, could you please provide us with your customer number?\n\nWe will forward your request to the appropriate department once we have this information.\n\nSupport Team — LabServ Ibérica",
+  "pregunta": null,
+  "alertas": [],
+  "idioma": "en",
+  "aviso": "delicado",
+  "motivo": "Contrato en renegociación: no mencionar condiciones comerciales."
+}

@@ -1,0 +1,27 @@
+{
+  "equipo": "Espectrofotómetro SpecX",
+  "numero_serie": "SX5600111",
+  "sintoma": "Err 31",
+  "causa": null,
+  "accion_realizada": "cambio la lámpara del SpecX",
+  "piezas_usadas": [
+    {
+      "nombre": "lámpara",
+      "cantidad": 1,
+      "referencia": null
+    }
+  ],
+  "piezas_a_pedir": [],
+  "horas_trabajo": 1.5,
+  "horas_desplazamiento": null,
+  "codigo_error": "Err 31",
+  "estado": "resuelto",
+  "seguimiento": null,
+  "campos_dudosos": [
+    {
+      "campo": "codigo_error",
+      "motivo": "La nota menciona más de un código; confirmar cuál es de este equipo."
+    }
+  ],
+  "alertas": []
+}

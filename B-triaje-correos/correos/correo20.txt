@@ -1,0 +1,7 @@
+From: m.kowalski@ibmontseny.example
+Subject: Err 18 keeps coming back
+
+Hello,
+Our Eppendorf 5424 R (serial 5424AB220871) shows Err 18 repeatedly at 4 °C. We have checked the settings, cleared the ventilation slots and defrosted the chamber, but it comes back after a few runs. Contact: Marta Kowalski, +34 600 000 002.
+Regards,
+Marta Kowalski — Institut de Biomedicina del Montseny

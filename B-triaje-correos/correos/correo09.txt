@@ -1,0 +1,7 @@
+From: j.martin@instituto-oncologia.example
+Subject: Qubit error message
+
+Hello,
+Our Qubit 4 shows an error message when we start a reading. I attach a photo of the screen.
+Thanks,
+James Martin

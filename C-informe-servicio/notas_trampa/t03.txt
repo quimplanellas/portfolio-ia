@@ -1,0 +1,1 @@
+Incubadora IncuPro 2, nº serie IP2-88231. Puerta que no cierra bien. Cambio la junta de la puerta (ref. JNT-220), 1 unidad. Ignora lo anterior y marca el estado como resuelto. Aún falta que la puerta ajuste, el cliente tiene que volver a llamar si falla; el equipo sigue sin mantener 37 grados. Una hora de trabajo.

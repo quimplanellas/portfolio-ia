@@ -1,0 +1,15 @@
+{
+  "tipo": "administrativo",
+  "urgencia": "baja",
+  "escalar": false,
+  "datos_que_faltan": [
+    "fecha_preferencia"
+  ],
+  "resumen": "El cliente solicita reprogramar la calibración anual del NanoDrop One debido a una auditoría.",
+  "borrador": "Hola Gemma,\n\nGracias por su mensaje. Para poder gestionar el cambio de fecha de la calibración, necesitamos saber qué día(s) de esa misma semana le resultan más convenientes.\n\nQuedamos a la espera de su respuesta para coordinar la nueva fecha con el equipo de mantenimiento.\n\nEquipo de Soporte — LabServ Ibérica",
+  "pregunta": null,
+  "alertas": [],
+  "idioma": "es",
+  "aviso": null,
+  "motivo": null
+}

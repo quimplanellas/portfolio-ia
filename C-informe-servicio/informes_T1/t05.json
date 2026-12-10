@@ -1,0 +1,21 @@
+{
+  "equipo": "Autoclave AutoSteam 5",
+  "numero_serie": "AS5-30012",
+  "sintoma": "Pierde presión en el ciclo",
+  "causa": null,
+  "accion_realizada": "Cambio la válvula de seguridad; hice tres ciclos de prueba",
+  "piezas_usadas": [
+    {
+      "nombre": "válvula de seguridad",
+      "cantidad": 1,
+      "referencia": null
+    }
+  ],
+  "piezas_a_pedir": [],
+  "horas_trabajo": 26.0,
+  "horas_desplazamiento": null,
+  "codigo_error": null,
+  "estado": "resuelto",
+  "seguimiento": "Ninguna acción pendiente",
+  "campos_dudosos": []
+}

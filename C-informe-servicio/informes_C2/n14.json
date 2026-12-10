@@ -1,0 +1,15 @@
+{
+  "equipo": "CFX96 Dx",
+  "numero_serie": "785BR07070",
+  "sintoma": "Error de comunicación con el ordenador",
+  "causa": null,
+  "accion_realizada": "Reinstaló los drivers del CFX Manager; reinició el PC",
+  "piezas_usadas": [],
+  "piezas_a_pedir": [],
+  "horas_trabajo": 1.17,
+  "horas_desplazamiento": null,
+  "codigo_error": null,
+  "estado": "resuelto",
+  "seguimiento": null,
+  "campos_dudosos": []
+}

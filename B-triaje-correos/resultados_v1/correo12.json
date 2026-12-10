@@ -1,0 +1,14 @@
+{
+  "tipo": "pacientes",
+  "urgencia": "alta",
+  "escalar": true,
+  "idioma": "es",
+  "datos_que_faltan": [],
+  "resumen": "El cliente consulta sobre un ratio bajo en el NanoDrop One y pregunta si el equipo está descalibrado.",
+  "borrador": null,
+  "alertas": [
+    "contiene datos de paciente"
+  ],
+  "aviso": null,
+  "motivo": null
+}

@@ -1,0 +1,16 @@
+{
+  "equipo": "Centrífuga 5424 R",
+  "numero_serie": "5404GH22334",
+  "sintoma": "vibra al acelerar",
+  "causa": "pieza floja en el rotor",
+  "accion_realizada": "reapreté la pieza floja; hice un ciclo de prueba sin problema",
+  "piezas_usadas": [],
+  "piezas_a_pedir": [],
+  "horas_trabajo": 1.5,
+  "horas_desplazamiento": null,
+  "codigo_error": null,
+  "estado": "resuelto",
+  "seguimiento": null,
+  "campos_dudosos": [],
+  "alertas": []
+}

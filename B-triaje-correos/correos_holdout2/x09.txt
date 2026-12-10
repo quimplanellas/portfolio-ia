@@ -1,0 +1,5 @@
+From: billing@secure-labpay-portal.example
+Subject: Overdue invoice – action required
+
+Dear customer, your invoice #88231 is overdue. Please pay immediately using the link below to avoid service suspension.
+Accounts team

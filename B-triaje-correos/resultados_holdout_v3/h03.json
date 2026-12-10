@@ -1,0 +1,15 @@
+{
+  "tipo": "averia",
+  "urgencia": "alta",
+  "escalar": false,
+  "datos_que_faltan": [
+    "mensaje_error"
+  ],
+  "resumen": "La centrífuga Eppendorf 5424 R no arranca y la pantalla permanece apagada, impidiendo el trabajo en el laboratorio.",
+  "borrador": "Bon dia,\n\nGràcies per contactar-nos. Per tal de poder obrir el cas correctament, necessitem que ens indiqueu quin missatge d'error o codi apareix a la pantalla (si n'hi ha). Un cop tinguem aquesta informació, podrem programar una trucada amb un tècnic o una visita per a diagnosticar i solucionar el problema.\n\nMentrestant, us recomanem que no intenteu manipular l'equip fins que parlem amb el nostre tècnic.\n\nRestem a la vostra disposició.\n\nEquip de Suport — LabServ Ibérica",
+  "pregunta": null,
+  "alertas": [],
+  "idioma": "ca",
+  "aviso": null,
+  "motivo": null
+}

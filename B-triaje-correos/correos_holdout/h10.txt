@@ -1,0 +1,5 @@
+De: tecnico.lab@hospital-g.example
+Asunto: Err 6 centrífuga
+
+Mientras procesaba la muestra del paciente Josep Ribas (NHC 77310), la centrífuga 5424 R (n.º de serie 5424AB118820) ha mostrado Err 6 dos veces seguidas. Contacto: 600 000 009.
+Santi

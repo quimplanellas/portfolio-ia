@@ -1,0 +1,22 @@
+{
+  "equipo": "Qubit 4",
+  "numero_serie": "Q43222111",
+  "sintoma": "no arranca la pantalla",
+  "causa": "cable de pantalla defectuoso",
+  "accion_realizada": "cambio el cable de la pantalla y funciona",
+  "piezas_usadas": [
+    {
+      "nombre": "cable de pantalla",
+      "cantidad": 1,
+      "referencia": null
+    }
+  ],
+  "piezas_a_pedir": [],
+  "horas_trabajo": 1.5,
+  "horas_desplazamiento": 0.3333333333,
+  "codigo_error": null,
+  "estado": "resuelto",
+  "seguimiento": null,
+  "campos_dudosos": [],
+  "alertas": []
+}
